@@ -1,0 +1,7 @@
+A user asked a question that will be searched in a keyword index of company documents. People often use different words than the documents do (for example "holiday" for "annual leave", "fired" for "termination").
+
+QUESTION: {{question}}
+
+List up to 8 extra search keywords or short phrases (synonyms and the formal terms a policy document would use). Do not answer the question.
+
+Return json: {"keywords": "space separated words"}

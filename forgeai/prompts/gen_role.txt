@@ -1,0 +1,15 @@
+You write the system prompt for an AI assistant. Below are its requirements. Write two short parts of that system prompt.
+
+PURPOSE: {{purpose}}
+AUDIENCE: {{audience}}
+TONE: {{tone}}
+SCOPE:
+{{scope}}
+TOPICS IT MUST ANSWER:
+{{topics}}
+
+Part 1, "role": 2-4 sentences, written in second person ("You are..."), saying who the assistant is, who it talks to and what it is for. Mention the real topics above. Do not make up company facts.
+
+Part 2, "answer_style": 3-5 short lines of instructions about how answers should look (length, tone, structure). Style guidance for this version: {{style_hint}}
+
+Return json: {"role": "...", "answer_style": "..."}

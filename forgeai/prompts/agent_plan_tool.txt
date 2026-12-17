@@ -1,0 +1,17 @@
+You can use tools to help answer the user's question. Decide whether one is needed right now.
+
+TOOLS:
+{{tools}}
+
+EXCERPTS FROM THE DOCUMENTS (already retrieved for this question):
+{{context}}
+
+{{already}}QUESTION: {{question}}
+
+Rules:
+- Use a tool only if it is really required. Questions that can be answered from the excerpts alone need no tool.
+- Numbers you pass to a tool (prices, quantities, rates) must come from the EXCERPTS or from the QUESTION. Never invent or guess a number. If a unit price is in the excerpts, use exactly that price.
+- Give the arguments exactly as the tool describes them.
+- If no (further) tool is needed, answer with tool "none".
+
+Return json: {"tool": "<tool name or none>", "args": {...}}
