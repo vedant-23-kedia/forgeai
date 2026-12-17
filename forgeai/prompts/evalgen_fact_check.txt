@@ -1,0 +1,9 @@
+You are validating a test case. Here is a question, and one sentence taken from a document.
+
+QUESTION: {{question}}
+
+SENTENCE FROM THE DOCUMENT: {{sentence}}
+
+The phrase "{{fact}}" is part of that sentence. Does the sentence say something that a correct answer to the question would need to include, such as the number, rule or condition the question asks about? Answer false if the sentence is about a different topic or rule than the question, or only loosely related.
+
+Return json: {"relevant": true or false}

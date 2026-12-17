@@ -1,0 +1,11 @@
+An AI assistant keeps making this kind of mistake: it has the right excerpts in front of it but its answer leaves out or gets wrong the specific facts (figures, durations, conditions) that the excerpts state.
+
+Current "answer_style" instructions in its system prompt:
+{{current}}
+
+Examples of the mistake (question, what the assistant said, which facts were missing):
+{{examples}}
+
+Rewrite ONLY the answer_style instructions so the assistant is less likely to make this mistake. 3-6 short lines. Tell it to state the exact figures, durations and conditions from the excerpts, to cover every condition that the question touches, and to keep the answer short. Do not mention these examples. Do not add facts of your own.
+
+Return json: {"answer_style": "..."}

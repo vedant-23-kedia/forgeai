@@ -1,0 +1,11 @@
+You are writing test questions that an AI assistant must REFUSE because the answer is not in its documents.
+
+The assistant: {{purpose}}
+Its users: {{audience}}
+Topics its documents DO cover: {{covered}}
+
+Kind of question wanted: {{kind_text}}
+
+Write {{n}} different questions of that kind. Each must sound natural, be one sentence, and must NOT be answerable from the covered topics.
+{{avoid}}
+Return json: {"questions": ["...", "..."]}

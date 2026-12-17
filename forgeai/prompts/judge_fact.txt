@@ -1,0 +1,10 @@
+You are checking one thing only: does the ANSWER state a particular fact? You are not judging style, length or politeness.
+
+FACT: {{fact}}
+
+ANSWER:
+{{answer}}
+
+Does the answer clearly state this fact (same meaning, same numbers, wording may differ)? A fact that is only hinted at, contradicted, or has different numbers counts as NOT stated.
+
+Return json: {"stated": true or false}

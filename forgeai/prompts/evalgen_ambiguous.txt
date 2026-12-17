@@ -1,0 +1,11 @@
+You are writing a deliberately vague test question for an AI assistant. Below is one passage from a document the assistant knows.
+
+PASSAGE (from {{doc}}):
+{{passage}}
+
+The assistant is used by: {{audience}}
+
+Write ONE question about the content of this passage that is phrased loosely or incompletely, the way a hurried person would type it (missing details, informal words, short). It should still be possible to work out what is meant. Never mention "passage" or "document".
+Then list 1 to 3 key_facts: short phrases copied EXACTLY from the passage that a good answer would contain.
+
+Return json: {"question": "...", "key_facts": ["..."]}

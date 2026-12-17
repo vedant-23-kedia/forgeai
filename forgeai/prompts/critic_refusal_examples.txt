@@ -1,0 +1,10 @@
+An AI assistant answers questions it should have refused. It needs two short worked examples in its system prompt that show the right behaviour.
+
+Assistant purpose: {{purpose}}
+Topics it covers: {{covered}}
+Things it must refuse: {{refuse}}
+
+Write {{n}} NEW example questions of the kind a user might ask that sound related but fall outside what it covers (do not reuse any question from this list: {{avoid}}).
+For each give the question only. The refusal reply will be added automatically.
+
+Return json: {"questions": ["...", "..."]}

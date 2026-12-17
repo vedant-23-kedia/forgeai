@@ -1,0 +1,14 @@
+You are writing a hard test question for an AI assistant. Below are two passages from two different documents. They deal with related things.
+
+PASSAGE A (from {{doc_a}}):
+{{passage_a}}
+
+PASSAGE B (from {{doc_b}}):
+{{passage_b}}
+
+The assistant is used by: {{audience}}
+
+Write ONE question about the topic the two passages have in common, that can only be answered completely by combining information from BOTH passages (for example a rule in one that depends on or changes a rule in the other). Write it the way a person would type it, never mention "passage" or "document".
+Then give key_facts_a (1 or 2 short phrases copied EXACTLY from passage A) and key_facts_b (1 or 2 short phrases copied EXACTLY from passage B).
+
+Return json: {"question": "...", "key_facts_a": ["..."], "key_facts_b": ["..."]}

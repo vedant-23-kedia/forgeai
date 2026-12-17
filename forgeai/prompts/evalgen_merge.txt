@@ -1,0 +1,6 @@
+Combine these two questions into ONE natural question that asks for both things. Keep every specific detail of both. Write it the way a person would type it, as a single question.
+
+QUESTION 1: {{q1}}
+QUESTION 2: {{q2}}
+
+Return json: {"question": "..."}

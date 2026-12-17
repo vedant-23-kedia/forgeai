@@ -1,0 +1,14 @@
+You are writing a test question for an AI assistant. Below is one passage from a document the assistant knows.
+
+PASSAGE (from {{doc}}):
+{{passage}}
+
+The assistant is used by: {{audience}}
+
+Write ONE question that a real user from that audience might ask and that this passage answers clearly.
+Rules:
+- Write it the way a person would type it. Never say "according to the passage", "the text" or "the document".
+- The question must be answerable from this passage alone, and be specific (not "tell me about leave").
+- Then list 1 to 3 key_facts: short phrases (numbers, durations, names, conditions) copied EXACTLY, character for character, from the passage. A correct answer must contain them.
+
+Return json: {"question": "...", "key_facts": ["...", "..."]}

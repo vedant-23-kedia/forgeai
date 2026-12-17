@@ -1,0 +1,11 @@
+You are checking whether an ANSWER is fully supported by the SOURCE text. Ignore style and length. Only look for claims in the answer that the source does not support.
+
+SOURCE:
+{{context}}
+
+ANSWER:
+{{answer}}
+
+Is every factual claim in the answer supported by the source?
+
+Return json: {"supported": true or false, "unsupported_claim": "the claim, or empty"}
