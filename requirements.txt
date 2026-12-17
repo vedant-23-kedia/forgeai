@@ -1,0 +1,6 @@
+requests>=2.31
+pypdf>=4.0
+streamlit>=1.30
+# only needed to rebuild the demo pdfs and for the tests
+reportlab>=4.0
+pytest>=8.0
