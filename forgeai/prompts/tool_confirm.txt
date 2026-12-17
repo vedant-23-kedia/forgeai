@@ -1,0 +1,10 @@
+Someone wrote this sentence while describing an AI assistant they want built:
+
+"{{quote}}"
+
+Does this sentence ask for the assistant to be able to do the following?
+Ability: {{needs}}
+
+Answer true only if the sentence itself asks for that ability. Answer false if the sentence is about a different ability, even if it sounds related.
+
+Return json: {"asks_for_it": true or false}

@@ -1,0 +1,14 @@
+Nobody is available to answer a clarifying question about an assistant that is being built, so you have to answer it yourself as sensibly as you can.
+
+BRIEF:
+{{brief}}
+
+DOCUMENTS IN THE FOLDER:
+{{profile}}
+
+QUESTION:
+{{question}}
+
+Answer in one or two sentences. Use only what the brief and the documents suggest. If neither tells you, pick the safest, most conservative option and say it is an assumption.
+
+Return json: {"answer": "...", "basis": "brief_or_documents" or "assumption"}

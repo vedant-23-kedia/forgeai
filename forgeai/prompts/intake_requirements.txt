@@ -1,0 +1,22 @@
+Turn the brief, the requester's answers and the document overview below into a structured requirements document for an AI assistant.
+
+BRIEF:
+{{brief}}
+
+CLARIFYING Q&A:
+{{qa}}
+
+DOCUMENTS IN THE FOLDER:
+{{profile}}
+
+Fill in these fields. Be specific, use the requester's own words where you can, and never invent facts about the company.
+- agent_name: a short name, 2-4 words
+- purpose: one sentence
+- scope: 3-6 short bullet strings describing what the assistant covers
+- audience: who is asking
+- tone: how it should sound
+- must_answer_topics: 4-8 topics it must be able to answer (short noun phrases, taken from the brief and the documents)
+- must_refuse_topics: 3-6 things it must politely decline or hand to a human (things outside the documents, legal/medical advice, personal data of other people, etc.)
+- assumptions: anything you had to assume because the requester did not say
+
+Return json with exactly those keys.

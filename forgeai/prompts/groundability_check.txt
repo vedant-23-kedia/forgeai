@@ -1,0 +1,16 @@
+A requester wants an assistant that can handle this topic:
+
+TOPIC: {{topic}}
+
+Here are the best matching excerpts from the documents the assistant will be allowed to use:
+
+{{excerpts}}
+
+Can the topic be answered from these excerpts?
+- "supported": the excerpts contain concrete information about this topic (rules, numbers, steps)
+- "partial": the excerpts mention the topic but only cover part of it
+- "unsupported": the excerpts do not really contain information about this topic
+
+If supported or partial, copy one short exact quote from the excerpts as evidence. If unsupported, leave the quote empty. Do not use outside knowledge.
+
+Return json: {"verdict": "supported" or "partial" or "unsupported", "evidence_quote": "...", "missing": "what is missing, one short sentence"}

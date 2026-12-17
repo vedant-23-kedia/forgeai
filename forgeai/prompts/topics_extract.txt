@@ -1,0 +1,15 @@
+Below is a brief for an AI assistant and the requirements written from it. List every distinct thing the requester expects the assistant to be able to answer or do.
+
+BRIEF:
+{{brief}}
+
+REQUIREMENTS (scope and must-answer topics):
+{{scope}}
+
+For each item give:
+- topic: a short noun phrase (max 8 words)
+- quote: a short exact phrase copied from the BRIEF that this item comes from (if it only comes from the requirements, copy it from there)
+
+Maximum 8 items. Do not invent items that are not in the brief or the requirements. Do not merge unrelated items. Make sure every separate request in the brief gets its own item, including the last sentence of the brief.
+
+Return json: {"topics": [{"topic": "...", "quote": "..."}]}

@@ -1,0 +1,11 @@
+An AI assistant is being specified. Here are the sentences of its brief and requirements, numbered:
+
+{{sentences}}
+
+Question: which sentence asks the assistant to be able to do the following?
+
+    {{needs}}
+
+Answer with the number of the single best sentence. If no sentence asks for this ability, answer 0. A plain document question-and-answer assistant does not have this ability unless a sentence says so explicitly.
+
+Return json: {"sentence_number": 0, "reason": "one short sentence"}
