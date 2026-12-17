@@ -1,0 +1,24 @@
+Eastgate Container Terminal - Ship-to-Shore Crane Operations SOP
+
+Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.
+
+1. Wind limits for lifting
+Container lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.
+
+2. Stowing cranes in high wind
+When the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.
+
+3. Rain and visibility
+Lifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay.
+
+4. Who can suspend operations
+Any crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal.
+
+5. Cranes that are out of service
+A crane that is out of service must have its main power isolated, a red tag fitted at the operator's cab door, and the fault logged in the maintenance system within 30 minutes. A tagged crane can only be returned to service by the maintenance supervisor after a documented check.
+
+6. Shift handover
+Handover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.
+
+7. Personal protective equipment
+Everyone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection. Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving.

@@ -1,0 +1,43 @@
+part_no,description,category,supplier,unit_price_usd,stock_qty,lead_time_days,min_order_qty,criticality
+NM-1001,"Fuel injector nozzle, main engine MAN B&W 6S50",Engine,Nordmar,412.0,18,0,6,A
+NM-1002,"Piston ring set, 50cm bore",Engine,Nordmar,985.5,4,0,2,A
+NM-1003,"Cylinder liner, 50cm bore",Engine,Nordmar,6240.0,0,56,1,A
+NM-1004,Turbocharger cartridge assembly,Engine,Nordmar,11800.0,0,70,1,A
+NM-1005,Exhaust valve spindle,Engine,Nordmar,2150.0,3,0,1,A
+NM-1006,Fuel pump plunger and barrel,Engine,Nordmar,1320.0,5,0,2,A
+NM-1007,"Lube oil filter element, 25 micron",Engine,Nordmar,68.4,120,0,24,B
+NM-1008,"Fuel oil filter element, 10 micron",Engine,Nordmar,54.9,96,0,24,B
+NM-1009,Air cooler gasket kit,Engine,Nordmar,143.0,22,0,4,C
+NM-1010,Crankcase relief valve,Engine,Nordmar,877.0,2,0,2,A
+NM-2001,"Centrifugal pump mechanical seal, 65mm",Pumps,Nordmar,238.0,14,0,4,B
+NM-2002,"Ballast pump impeller, bronze",Pumps,Nordmar,1760.0,2,0,1,A
+NM-2003,"Bilge pump motor, 7.5kW",Pumps,Nordmar,3480.0,0,42,1,B
+NM-2004,Oily water separator filter cartridge,Pumps,Nordmar,312.0,30,0,6,A
+NM-2005,Sea water cooling pump bearing set,Pumps,Nordmar,196.5,17,0,4,B
+NM-2006,Fresh water generator ejector nozzle,Pumps,Nordmar,455.0,6,0,2,C
+NM-3001,Alternator carbon brush set,Electrical,Nordmar,87.0,40,0,10,B
+NM-3002,Emergency generator starter motor,Electrical,Nordmar,2290.0,1,0,1,A
+NM-3003,"Circuit breaker, 630A, 3-pole",Electrical,Nordmar,1485.0,3,0,1,B
+NM-3004,"Navigation light LED lamp, masthead",Electrical,Nordmar,129.0,28,0,6,A
+NM-3005,Gyrocompass repeater unit,Electrical,Nordmar,4120.0,0,63,1,A
+NM-3006,Insulation resistance tester,Electrical,Nordmar,640.0,5,0,1,C
+PS-4001,"Mooring rope, 64mm polypropylene, 220m",Deck,Pacifica,1890.0,12,0,2,B
+PS-4002,Mooring winch brake lining set,Deck,Pacifica,745.0,6,0,2,A
+PS-4003,"Anchor chain shackle, 76mm",Deck,Pacifica,410.0,9,0,2,A
+PS-4004,"Hatch cover rubber packing, per metre",Deck,Pacifica,38.5,600,0,100,B
+PS-4005,"Cargo crane wire rope, 32mm, 150m",Deck,Pacifica,2760.0,4,0,1,B
+PS-4006,"Pilot ladder, 9m, certified",Deck,Pacifica,520.0,10,0,2,A
+PS-4007,"Deck paint, marine grade, 20L",Deck,Pacifica,214.0,85,0,10,C
+PS-4008,"Gangway net, 12m",Deck,Pacifica,175.0,7,0,2,C
+PS-5001,"Lifejacket, SOLAS approved, adult",Safety,Pacifica,62.0,140,0,20,A
+PS-5002,Lifebuoy with self-igniting light,Safety,Pacifica,118.0,32,0,6,A
+PS-5003,"Portable fire extinguisher, 9kg dry powder",Safety,Pacifica,96.0,55,0,10,A
+PS-5004,"Immersion suit, adult, large",Safety,Pacifica,340.0,18,0,4,A
+PS-5005,Lifeboat hydrostatic release unit,Safety,Pacifica,285.0,8,0,2,A
+PS-5006,EPIRB 406MHz beacon,Safety,Pacifica,1180.0,0,35,1,A
+PS-5007,"First aid kit, ship category B",Safety,Pacifica,210.0,20,0,4,B
+PS-5008,"Breathing apparatus cylinder, 6.8L",Safety,Pacifica,690.0,6,0,2,A
+PS-6001,"Engine room coverall, flame retardant",Stores,Pacifica,46.0,210,0,30,C
+PS-6002,"Safety helmet, white",Stores,Pacifica,19.5,300,0,50,C
+PS-6003,"Cleaning rags, 10kg bale",Stores,Pacifica,27.0,90,0,10,C
+PS-6004,"Marine grease, 18kg pail",Stores,Pacifica,133.0,40,0,6,B
