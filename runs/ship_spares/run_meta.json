@@ -1,0 +1,62 @@
+{
+  "model": "qwen2.5:3b",
+  "seed": 11,
+  "llm_stats": {
+    "calls": 477,
+    "cached": 345,
+    "prompt_tokens": 242255,
+    "completion_tokens": 18414,
+    "seconds": 448.36231541633606
+  },
+  "by_tag": {
+    "intake": {
+      "calls": 2,
+      "tokens": 2013,
+      "seconds": 0.0
+    },
+    "tools": {
+      "calls": 30,
+      "tokens": 4371,
+      "seconds": 0.0
+    },
+    "ground": {
+      "calls": 9,
+      "tokens": 4290,
+      "seconds": 0.0
+    },
+    "evalgen": {
+      "calls": 148,
+      "tokens": 37181,
+      "seconds": 0.0
+    },
+    "generate": {
+      "calls": 3,
+      "tokens": 1347,
+      "seconds": 0.0
+    },
+    "agent": {
+      "calls": 280,
+      "tokens": 210549,
+      "seconds": 443.49271845817566
+    },
+    "judge": {
+      "calls": 5,
+      "tokens": 918,
+      "seconds": 4.8695969581604
+    }
+  },
+  "tokens": 260669,
+  "wall_seconds": 450.3,
+  "judge_stats": {
+    "llm_fact_calls": 5,
+    "llm_upgrades": 2,
+    "llm_ground_calls": 0,
+    "llm_ground_upgrades": 0
+  },
+  "budget": {
+    "tokens": 260669,
+    "seconds": 452.9,
+    "max_tokens": 0,
+    "max_seconds": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tools": [],
+  "decisions": [
+    {
+      "tool": "csv_lookup",
+      "attached": false,
+      "reason": "no csv file in the document folder"
+    },
+    {
+      "tool": "calculator",
+      "attached": false,
+      "evidence": "",
+      "reason": "no sentence in the brief asks for this"
+    },
+    {
+      "tool": "weather_lookup",
+      "attached": false,
+      "evidence": "",
+      "reason": "no sentence in the brief asks for this"
+    },
+    {
+      "tool": "current_date",
+      "attached": false,
+      "evidence": "",
+      "reason": "no sentence in the brief asks for this"
+    }
+  ]
+}

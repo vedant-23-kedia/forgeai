@@ -1,0 +1,98 @@
+{
+  "topics": [
+    {
+      "topic": "Wind limits for lifting",
+      "quote": "Wind limits for lifting",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": "weather_lookup",
+      "evidence": "Container lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "crane_operations_sop.txt#1"
+    },
+    {
+      "topic": "Stowing cranes in high wind",
+      "quote": "Wind limits for lifting",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "When the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "crane_operations_sop.txt#2"
+    },
+    {
+      "topic": "Rain and visibility rules",
+      "quote": "Rain and visibility rules",
+      "status": "supported",
+      "coverage": 0.554,
+      "tool": null,
+      "evidence": "Lifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered.",
+      "reason": "documents cover it (coverage 0.55, quote verified)",
+      "top_chunk": "crane_operations_sop.txt#3"
+    },
+    {
+      "topic": "Who can suspend operations",
+      "quote": "Who can suspend operations",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "Any crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "crane_operations_sop.txt#4"
+    },
+    {
+      "topic": "Cranes out of service",
+      "quote": "Cranes that are out of service",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "A crane that is out of service must have its main power isolated, a red tag fitted at the operator's cab door, and the fault logged in the maintenance system within 30 minutes.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "crane_operations_sop.txt#5"
+    },
+    {
+      "topic": "Shift handover procedures",
+      "quote": "Handling shift handover procedures",
+      "status": "supported",
+      "coverage": 0.441,
+      "tool": null,
+      "evidence": "Handover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts.",
+      "reason": "documents cover it (coverage 0.44, quote verified)",
+      "top_chunk": "crane_operations_sop.txt#6"
+    },
+    {
+      "topic": "Current weather conditions in Rotterdam",
+      "quote": "Offering current weather conditions in Rotterdam",
+      "status": "tool",
+      "coverage": 0.0,
+      "tool": "weather_lookup",
+      "evidence": "",
+      "reason": "handled by the weather_lookup tool (documents alone: unsupported, coverage 0.00)",
+      "top_chunk": null
+    },
+    {
+      "topic": "Compliance with safety protocols",
+      "quote": "Ensuring compliance with safety protocols",
+      "status": "unsupported",
+      "coverage": 0.237,
+      "tool": null,
+      "evidence": "Everyone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection. Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving.",
+      "reason": "nothing usable in the documents (coverage 0.24); No additional information is missing.",
+      "top_chunk": "crane_operations_sop.txt#7"
+    }
+  ],
+  "unsupported": [
+    {
+      "topic": "Compliance with safety protocols",
+      "quote": "Ensuring compliance with safety protocols",
+      "status": "unsupported",
+      "coverage": 0.237,
+      "tool": null,
+      "evidence": "Everyone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection. Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving.",
+      "reason": "nothing usable in the documents (coverage 0.24); No additional information is missing.",
+      "top_chunk": "crane_operations_sop.txt#7"
+    }
+  ],
+  "partial": [],
+  "abort": false
+}

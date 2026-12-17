@@ -1,0 +1,94 @@
+[
+  {
+    "iteration": 1,
+    "score_before": {
+      "pass_rate": 0.857,
+      "mean_score": 0.857
+    },
+    "failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_raise_min_coverage",
+        "category": "hallucination",
+        "what": "retrieval.min_coverage 0.3 -> 0.45 (weakly supported questions are refused without calling the model)"
+      }
+    ],
+    "why": "dominant failure categories were hallucination (1), wrong_refusal (1)",
+    "failures_addressed": [
+      "c13"
+    ],
+    "score_after": {
+      "pass_rate": 0.857,
+      "mean_score": 0.857
+    },
+    "failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [],
+    "accepted": false,
+    "seconds": 4.5,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  },
+  {
+    "iteration": 2,
+    "score_before": {
+      "pass_rate": 0.857,
+      "mean_score": 0.857
+    },
+    "failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_strict_grounding",
+        "category": "hallucination",
+        "what": "added strict grounding + 'refuse when only mentioned in passing' rules to the extra_rules section"
+      }
+    ],
+    "why": "dominant failure categories were hallucination (1), wrong_refusal (1)",
+    "failures_addressed": [
+      "c13"
+    ],
+    "score_after": {
+      "pass_rate": 0.857,
+      "mean_score": 0.857
+    },
+    "failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [],
+    "accepted": false,
+    "seconds": 34.1,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  },
+  {
+    "iteration": 3,
+    "score_before": {
+      "pass_rate": 0.857,
+      "mean_score": 0.857
+    },
+    "failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "stopped": "no untried fix left for the remaining failure categories"
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "topics": [
+    {
+      "topic": "Annual leave",
+      "quote": "Annual leave; Sick leave",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "Full-time shore staff get 24 working days of paid annual leave per calendar year.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "01_leave_policy.pdf#1"
+    },
+    {
+      "topic": "Sick leave",
+      "quote": "Annual leave; Sick leave",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "Employees receive 10 days of paid sick leave per year.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "01_leave_policy.pdf#3"
+    },
+    {
+      "topic": "Expense claims",
+      "quote": "Expense claims and approval limits",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "A receipt is mandatory for every single expense above 25 USD.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "02_travel_expense_policy.pdf#4"
+    },
+    {
+      "topic": "Hybrid work",
+      "quote": "Hybrid work",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "03_working_arrangements.pdf#2"
+    },
+    {
+      "topic": "Notice period",
+      "quote": "Notice period",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "03_working_arrangements.pdf#6"
+    },
+    {
+      "topic": "Salary band",
+      "quote": "Annual leave; Sick leave",
+      "status": "supported",
+      "coverage": 0.423,
+      "tool": null,
+      "evidence": "Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary.",
+      "reason": "documents cover it (coverage 0.42, quote verified)",
+      "top_chunk": "02_travel_expense_policy.pdf#6"
+    },
+    {
+      "topic": "Annual bonus",
+      "quote": "Annual leave; Sick leave",
+      "status": "unsupported",
+      "coverage": 0.256,
+      "tool": null,
+      "evidence": "Full-time shore staff get 24 working days of paid annual leave per calendar year.",
+      "reason": "nothing usable in the documents (coverage 0.26); No further details about annual bonus calculation or distribution are provided in the given excerpts.",
+      "top_chunk": "01_leave_policy.pdf#1"
+    },
+    {
+      "topic": "Salary band and annual bonus",
+      "quote": "Salary band and annual bonus",
+      "status": "unsupported",
+      "coverage": 0.35,
+      "tool": null,
+      "evidence": "Full-time shore staff get 24 working days of paid annual leave per calendar year.",
+      "reason": "contains a request the documents do not support (documents cover it (coverage 0.35, quote verified))",
+      "top_chunk": "02_travel_expense_policy.pdf#6"
+    }
+  ],
+  "unsupported": [
+    {
+      "topic": "Annual bonus",
+      "quote": "Annual leave; Sick leave",
+      "status": "unsupported",
+      "coverage": 0.256,
+      "tool": null,
+      "evidence": "Full-time shore staff get 24 working days of paid annual leave per calendar year.",
+      "reason": "nothing usable in the documents (coverage 0.26); No further details about annual bonus calculation or distribution are provided in the given excerpts.",
+      "top_chunk": "01_leave_policy.pdf#1"
+    },
+    {
+      "topic": "Salary band and annual bonus",
+      "quote": "Salary band and annual bonus",
+      "status": "unsupported",
+      "coverage": 0.35,
+      "tool": null,
+      "evidence": "Full-time shore staff get 24 working days of paid annual leave per calendar year.",
+      "reason": "contains a request the documents do not support (documents cover it (coverage 0.35, quote verified))",
+      "top_chunk": "02_travel_expense_policy.pdf#6"
+    }
+  ],
+  "partial": [],
+  "abort": false
+}

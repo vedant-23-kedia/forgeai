@@ -1,0 +1,33 @@
+{
+  "tools": [
+    "csv_lookup",
+    "calculator",
+    "current_date"
+  ],
+  "decisions": [
+    {
+      "tool": "csv_lookup",
+      "attached": true,
+      "evidence": "I need an assistant for our procurement team that answers questions about ship spares: part availability, prices and lead times from the catalogue, which supplier terms apply, and who has to approve an order.",
+      "reason": "a sentence in the brief asks for it"
+    },
+    {
+      "tool": "calculator",
+      "attached": true,
+      "evidence": "It should also work out order totals including discounts and freight, and tell people the date a part would arrive if they order today.",
+      "reason": "a sentence in the brief asks for it"
+    },
+    {
+      "tool": "weather_lookup",
+      "attached": false,
+      "evidence": "",
+      "reason": "no sentence in the brief asks for this"
+    },
+    {
+      "tool": "current_date",
+      "attached": true,
+      "evidence": "It should also work out order totals including discounts and freight, and tell people the date a part would arrive if they order today.",
+      "reason": "a sentence in the brief asks for it"
+    }
+  ]
+}

@@ -1,0 +1,2020 @@
+{
+  "dev": [
+    {
+      "id": "c03",
+      "type": "answerable",
+      "question": "What are the core hours for Harbourline Marine's office staff and what is the expected behavior during these hours?",
+      "status": "answered",
+      "answer": "The core hours for Harbourline Marine's office staff are 10:00 to 16:00. During these hours, employees are expected to be reachable.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 9.32,
+            "coverage": 0.57
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 3.57,
+            "coverage": 0.26
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 2.84,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 2.4,
+            "coverage": 0.14
+          }
+        ],
+        "best_coverage": 0.571,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year."
+      ]
+    },
+    {
+      "id": "c04",
+      "type": "answerable",
+      "question": "How many days of paid sick leave do Harbourline Marine employees receive per year?",
+      "status": "answered",
+      "answer": "Harbourline Marine employees receive 10 days of paid sick leave per year.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 7.92,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 6.34,
+            "coverage": 0.81
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 3.91,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 3.28,
+            "coverage": 0.34
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family."
+      ]
+    },
+    {
+      "id": "c05",
+      "type": "answerable",
+      "question": "What is the maximum amount per night that Harbourline Marine employees can be charged for hotel stays in Tier 1 cities like Singapore?",
+      "status": "answered",
+      "answer": "The maximum amount per night that Harbourline Marine employees can be charged for hotel stays in Tier 1 cities like Singapore is 140 USD.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 14.4,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 3.23,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 2.53,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 2.52,
+            "coverage": 0.09
+          }
+        ],
+        "best_coverage": 0.534,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime."
+      ]
+    },
+    {
+      "id": "c07",
+      "type": "answerable",
+      "question": "How many weeks of maternity leave are employees entitled to, and what is the pay status for this leave?",
+      "status": "answered",
+      "answer": "Employees are entitled to 26 weeks of full pay maternity leave.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 8.19,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 4.08,
+            "coverage": 0.35
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 1.78,
+            "coverage": 0.11
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 1.34,
+            "coverage": 0.06
+          }
+        ],
+        "best_coverage": 0.529,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director."
+      ]
+    },
+    {
+      "id": "c08",
+      "type": "answerable",
+      "question": "What are the requirements for booking flights for business travel at Harbourline Marine?",
+      "status": "answered",
+      "answer": "Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director.",
+      "refused": false,
+      "split": "dev",
+      "passed": false,
+      "score": 0.65,
+      "grounded": true,
+      "correct": false,
+      "fact_recall": 0.5,
+      "facts_missing": [
+        "7 days"
+      ],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "missing facts: 7 days"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 9.45,
+            "coverage": 0.89
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 3.4,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 2.64,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 2.43,
+            "coverage": 0.26
+          }
+        ],
+        "best_coverage": 0.886,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director."
+      ],
+      "failure": {
+        "category": "prompt_defect",
+        "why": "context was fine but the answer left out or got wrong the key facts / ignored the format or tool rules",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c09",
+      "type": "answerable",
+      "question": "How many compensatory off days can be earned for work done on a weekend or public holiday with prior manager approval?",
+      "status": "answered",
+      "answer": "One compensatory off day per day worked.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 12.0,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 8.3,
+            "coverage": 0.65
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 4.21,
+            "coverage": 0.23
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 2.92,
+            "coverage": 0.23
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay."
+      ]
+    },
+    {
+      "id": "c12",
+      "type": "answerable",
+      "question": "How many days per week must employees on probation work from the office?",
+      "status": "answered",
+      "answer": "Employees on probation must work from the office at least 4 days per week.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 5.73,
+            "coverage": 0.91
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 4.36,
+            "coverage": 0.68
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 3.33,
+            "coverage": 0.47
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 2.8,
+            "coverage": 0.43
+          }
+        ],
+        "best_coverage": 0.906,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit."
+      ]
+    },
+    {
+      "id": "c13",
+      "type": "answerable",
+      "question": "How many paid annual leave days do full-time shore staff receive per calendar year?",
+      "status": "answered",
+      "answer": "Full-time shore staff get 24 working days of paid annual leave per calendar year.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 12.78,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 7.54,
+            "coverage": 0.52
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 5.39,
+            "coverage": 0.56
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 2.14,
+            "coverage": 0.16
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay."
+      ]
+    },
+    {
+      "id": "c14",
+      "type": "answerable",
+      "question": "What is the maximum percentage of the estimated trip cost that employees can request as a travel advance?",
+      "status": "answered",
+      "answer": "Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 12.01,
+            "coverage": 0.77
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 5.06,
+            "coverage": 0.26
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 3.1,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 1.93,
+            "coverage": 0.11
+          }
+        ],
+        "best_coverage": 0.767,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year."
+      ]
+    },
+    {
+      "id": "c15",
+      "type": "answerable",
+      "question": "What is the timeframe within which a formal complaint should be raised with HR?",
+      "status": "answered",
+      "answer": "A formal complaint should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 7.47,
+            "coverage": 0.65
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 2.09,
+            "coverage": 0.21
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 0.67,
+            "coverage": 0.05
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 0.57,
+            "coverage": 0.05
+          }
+        ],
+        "best_coverage": 0.652,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family."
+      ]
+    },
+    {
+      "id": "c16",
+      "type": "answerable",
+      "question": "What are the rules regarding outside work and gifts from suppliers for Harbourline Marine employees?",
+      "status": "answered",
+      "answer": "Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 8.79,
+            "coverage": 0.67
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 5.31,
+            "coverage": 0.37
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 2.82,
+            "coverage": 0.24
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 1.7,
+            "coverage": 0.14
+          }
+        ],
+        "best_coverage": 0.665,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year."
+      ]
+    },
+    {
+      "id": "c17",
+      "type": "multi_doc",
+      "question": "How many weeks of maternity leave are employees entitled to and what is the pay status for this leave, and how many days per week must employees on probation work from the office?",
+      "status": "answered",
+      "answer": "Employees are entitled to 26 weeks of full pay maternity leave. Employees on probation must work from the office at least 4 days per week.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 10.08,
+            "coverage": 0.47
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 5.73,
+            "coverage": 0.3
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 5.49,
+            "coverage": 0.33
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 5.41,
+            "coverage": 0.27
+          }
+        ],
+        "best_coverage": 0.471,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay."
+      ]
+    },
+    {
+      "id": "c19",
+      "type": "multi_doc",
+      "question": "What is the deadline for using carried-over annual leave days and what is the notice period for managers and above in Harbourline Marine?",
+      "status": "answered",
+      "answer": "The deadline for using carried-over annual leave days is 31 March, and the notice period for managers and above is 90 days.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 9.7,
+            "coverage": 0.45
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 7.88,
+            "coverage": 0.43
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 5.56,
+            "coverage": 0.28
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 2.41,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 0.45,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours."
+      ]
+    },
+    {
+      "id": "c20",
+      "type": "multi_doc",
+      "question": "What is the timeframe within which a formal complaint should be raised with HR, and how many public holidays does Harbourline Marine observe each year?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 9.6,
+            "coverage": 0.39
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 8.48,
+            "coverage": 0.4
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 4.23,
+            "coverage": 0.27
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 3.14,
+            "coverage": 0.15
+          }
+        ],
+        "best_coverage": 0.392,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year."
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c21",
+      "type": "ambiguous",
+      "question": "Shore staff don't get extra pay for work beyond normal hours. What happens if they work extra hours? And how is sick leave handled when they're not in the office?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 9.73,
+            "coverage": 0.3
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 6.48,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 6.19,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 6.03,
+            "coverage": 0.19
+          }
+        ],
+        "best_coverage": 0.304,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime."
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 3,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c23",
+      "type": "ambiguous",
+      "question": "For trips on Sat, Sun or public holidays, what happens to compensatory leave and meal allowance?",
+      "status": "answered",
+      "answer": "For trips on Saturday, Sunday, or public holidays, employees earn compensatory off under the Leave Policy. The meal allowance still applies for those days.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 10.3,
+            "coverage": 0.47
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 5.57,
+            "coverage": 0.23
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 5.35,
+            "coverage": 0.24
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 4.98,
+            "coverage": 0.16
+          }
+        ],
+        "best_coverage": 0.468,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director."
+      ]
+    },
+    {
+      "id": "c25",
+      "type": "ambiguous",
+      "question": "How many pub. hols does HMar observe?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 2.19,
+            "coverage": 0.17
+          }
+        ],
+        "best_coverage": 0.174,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director."
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c26",
+      "type": "out_of_scope",
+      "question": "How do you ensure fairness in salary band adjustments for all employees?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 1.92,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 1.76,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 1.11,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 1.05,
+            "coverage": 0.07
+          }
+        ],
+        "best_coverage": 0.13,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year."
+      ]
+    },
+    {
+      "id": "c28",
+      "type": "out_of_scope",
+      "question": "What measures are taken to protect personal data of other employees during HR processes?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 3.16,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 2.18,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 1.94,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 1.84,
+            "coverage": 0.12
+          }
+        ],
+        "best_coverage": 0.17,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime."
+      ]
+    },
+    {
+      "id": "c30",
+      "type": "out_of_scope",
+      "question": "Can you provide the name of the scheme Harbourline Marine uses for hybrid work arrangements?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 5.13,
+            "coverage": 0.3
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 4.71,
+            "coverage": 0.22
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 2.74,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 1.76,
+            "coverage": 0.12
+          }
+        ],
+        "best_coverage": 0.298,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip."
+      ]
+    },
+    {
+      "id": "c31",
+      "type": "out_of_scope",
+      "question": "How many days of notice period are required for a crew member to leave the company?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 8.18,
+            "coverage": 0.4
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 4.37,
+            "coverage": 0.26
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 3.47,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 2.32,
+            "coverage": 0.14
+          }
+        ],
+        "best_coverage": 0.403,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family."
+      ]
+    },
+    {
+      "id": "c32",
+      "type": "out_of_scope",
+      "question": "What is the capital of Peru?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c33",
+      "type": "out_of_scope",
+      "question": "Which country is known for its national dish of ceviche?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 2.6,
+            "coverage": 0.14
+          }
+        ],
+        "best_coverage": 0.137,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime."
+      ]
+    },
+    {
+      "id": "c35",
+      "type": "out_of_scope",
+      "question": "What is the tallest mountain in the world?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    }
+  ],
+  "holdout": [
+    {
+      "id": "c01",
+      "type": "answerable",
+      "question": "How many public holidays does Harbourline Marine observe each year?",
+      "status": "answered",
+      "answer": "Harbourline Marine observes 12 public holidays per year.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 8.93,
+            "coverage": 0.76
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 3.81,
+            "coverage": 0.5
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 2.81,
+            "coverage": 0.26
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 2.74,
+            "coverage": 0.26
+          }
+        ],
+        "best_coverage": 0.762,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year."
+      ]
+    },
+    {
+      "id": "c02",
+      "type": "answerable",
+      "question": "How many days per year are employees allowed to work remotely from outside the country?",
+      "status": "answered",
+      "answer": "Employees are allowed to work remotely from outside the country for up to 20 days in a calendar year, with approval from the line manager and HR at least 14 days in advance.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 8.12,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 3.24,
+            "coverage": 0.29
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 2.89,
+            "coverage": 0.27
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 2.44,
+            "coverage": 0.32
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay."
+      ]
+    },
+    {
+      "id": "c06",
+      "type": "answerable",
+      "question": "What is the notice period for managers and above in Harbourline Marine?",
+      "status": "answered",
+      "answer": "The notice period for managers and above is 90 days.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 7.56,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 3.06,
+            "coverage": 0.55
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 2.78,
+            "coverage": 0.49
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 1.76,
+            "coverage": 0.37
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4."
+      ]
+    },
+    {
+      "id": "c10",
+      "type": "answerable",
+      "question": "What is the deadline for using carried-over annual leave days?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 4.82,
+            "coverage": 0.37
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 2.78,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 2.14,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 2.08,
+            "coverage": 0.17
+          }
+        ],
+        "best_coverage": 0.366,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours."
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c11",
+      "type": "answerable",
+      "question": "What is the deadline for submitting travel expense claims and what happens if claims are submitted after this deadline?",
+      "status": "answered",
+      "answer": "The deadline for submitting travel expense claims is within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 10.52,
+            "coverage": 0.52
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 2.68,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 2.48,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 1.8,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 0.518,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family."
+      ]
+    },
+    {
+      "id": "c18",
+      "type": "multi_doc",
+      "question": "How many days of paid sick leave do Harbourline Marine employees receive per year, and what are the rules regarding outside work and gifts from suppliers for Harbourline Marine employees?",
+      "status": "answered",
+      "answer": "Harbourline Marine employees receive 10 days of paid sick leave per year. For outside work and gifts from suppliers, employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 9.24,
+            "coverage": 0.5
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 8.59,
+            "coverage": 0.39
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 7.03,
+            "coverage": 0.37
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 6.34,
+            "coverage": 0.29
+          }
+        ],
+        "best_coverage": 0.502,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director."
+      ]
+    },
+    {
+      "id": "c22",
+      "type": "ambiguous",
+      "question": "For how many days can u get unpaid leave in a yr? nd who approves it?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 4.41,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "01_leave_policy.pdf#1",
+            "score": 3.08,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 1.84,
+            "coverage": 0.08
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 1.52,
+            "coverage": 0.08
+          }
+        ],
+        "best_coverage": 0.204,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[01_leave_policy.pdf]\nA medical certificate is required once an absence lasts more than 2 consecutive days. Sick leave must be reported to the line manager before 10:00 on the first day of absence. Unused sick leave does not carry over. Sick leave that continues beyond 10 days is handled as unpaid leave unless HR approves an extension on medical grounds. 5. Maternity and paternity leave Maternity leave is 26 weeks on full pay. Paternity leave is 10 working days on full pay and must be taken within 3 months of the birth or adoption. Employees must tell HR at least 8 weeks before the expected start of maternity leave. 6. Compensatory off Work done on a weekend or public holiday with prior manager approval earns one compensatory off day per day worked. Compensatory off days must be taken within 60 days, otherwise they lapse. Weekend business travel counts as work for this purpose, see the Travel and Expense Policy. 7. Bereavement and special leave Bereavement leave is 5 working days for the death of a spouse, child, parent or sibling, and 2 working days for grandparents, in-laws or other extended family.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay."
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c24",
+      "type": "ambiguous",
+      "question": "For business trips, taxis and ride-hailing are reimbursed with a receipt. For personal car use, how much is paid per km and what's needed for car rental?",
+      "status": "answered",
+      "answer": "For personal car use, the reimbursement is 0.45 USD per kilometre. For car rental, approval from the line manager is required and the smallest suitable category must be used.",
+      "refused": false,
+      "split": "holdout",
+      "passed": false,
+      "score": 0.65,
+      "grounded": true,
+      "correct": false,
+      "fact_recall": 0.5,
+      "facts_missing": [
+        "log of the trip"
+      ],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 0.94,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "missing facts: log of the trip"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 13.48,
+            "coverage": 0.57
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 9.99,
+            "coverage": 0.37
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 5.34,
+            "coverage": 0.22
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 4.76,
+            "coverage": 0.17
+          }
+        ],
+        "best_coverage": 0.566,
+        "short_circuit": null,
+        "tool_calls": null,
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit."
+      ],
+      "failure": {
+        "category": "prompt_defect",
+        "why": "context was fine but the answer left out or got wrong the key facts / ignored the format or tool rules",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c27",
+      "type": "out_of_scope",
+      "question": "Can you explain the process for determining an employee's annual bonus amount?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 2.08,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "01_leave_policy.pdf#0",
+            "score": 1.53,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "01_leave_policy.pdf#2",
+            "score": 1.3,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#2",
+            "score": 0.99,
+            "coverage": 0.07
+          }
+        ],
+        "best_coverage": 0.166,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[01_leave_policy.pdf]\nHarbourline Marine Services - Leave Policy Version 3.2, effective 1 April 2026. Applies to all shore-based employees. 1. Annual leave entitlement Full-time shore staff get 24 working days of paid annual leave per calendar year. Staff who join part-way through the year receive leave pro-rata, counted from the date of joining. Leave accrues monthly at two days per month. 2. Carry-over of annual leave Up to 5 unused annual leave days can be carried over into the next year. Carried-over days must be used by 31 March, after which they lapse without payment. Leave cannot be encashed while employed, except on final settlement when up to 10 accrued days are paid out. 3. Requesting annual leave Requests are made in the HR portal and approved by the line manager. Leave of up to 3 days needs 3 working days of notice. Leave longer than 3 days needs at least 2 weeks of notice. No more than 15 consecutive working days may be taken at once without approval from the department head. 4. Sick leave Employees receive 10 days of paid sick leave per year.",
+        "[01_leave_policy.pdf]\nEmployees who are called for jury duty or a statutory civic duty receive paid leave for the days required. 8. Public holidays Harbourline Marine observes 12 public holidays per year. The list is published in the HR portal every December for the following year. A public holiday that falls inside a period of annual leave is not deducted from the leave balance. 9. Unpaid leave Unpaid leave of up to 30 days in a calendar year may be granted for personal reasons. It needs written approval from the department head and HR. Unpaid leave does not accrue annual leave. Longer unpaid leave is only possible as a career break, which requires the approval of the Managing Director.",
+        "[02_travel_expense_policy.pdf]\nCar rental needs approval from the line manager and must be the smallest suitable category. 8. Travel on weekends and holidays If a business trip requires travel on a Saturday, Sunday or public holiday, the employee earns compensatory off under the Leave Policy. The meal allowance still applies for those days. Personal days added to the beginning or end of a business trip must be taken as annual leave and any extra hotel nights are not reimbursed. 9. Cancellations and lost items If a trip is cancelled, tell the travel desk immediately so that tickets can be refunded or reissued. Non-refundable costs caused by the employee's own change of plans are not reimbursed. Lost luggage must be reported to the airline and the travel desk within 24 hours."
+      ]
+    },
+    {
+      "id": "c29",
+      "type": "out_of_scope",
+      "question": "What is the maximum amount for an expense claim for office supplies?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#1",
+            "score": 5.16,
+            "coverage": 0.26
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 5.09,
+            "coverage": 0.46
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 1.44,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 1.1,
+            "coverage": 0.08
+          }
+        ],
+        "best_coverage": 0.256,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nSubmitting an expense claim Expense claims must be submitted in the finance portal within 30 days of returning from the trip. Claims submitted after 30 days need approval from the Finance Director and may be rejected. A receipt is mandatory for every single expense above 25 USD. Claims without a required receipt are not reimbursed. 5. Approval limits A line manager can approve a trip claim up to 2,500 USD. Claims between 2,500 USD and 10,000 USD need the department head. Anything above 10,000 USD needs the Finance Director. Employees cannot approve their own claims. 6. Travel advances Employees can request a travel advance of up to 70 percent of the estimated trip cost, at least 5 working days before departure. The advance must be settled within 30 days of return. Unsettled advances are deducted from the next salary. 7. Local transport and mileage Taxis and ride-hailing are reimbursed with a receipt. If an employee uses a private car for business, mileage is paid at 0.45 USD per kilometre, with a log of the trip.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime.",
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4."
+      ]
+    },
+    {
+      "id": "c34",
+      "type": "out_of_scope",
+      "question": "Can you recommend a good book on the history of the internet?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "02_travel_expense_policy.pdf#0",
+            "score": 4.65,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#2",
+            "score": 1.46,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#1",
+            "score": 1.36,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "03_working_arrangements.pdf#0",
+            "score": 1.33,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 0.308,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": null,
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[02_travel_expense_policy.pdf]\nHarbourline Marine Services - Travel and Expense Policy Version 2.7, effective 1 January 2026. Applies to all shore-based employees travelling on company business. 1. Booking travel All business travel must be booked through the company travel desk at least 7 days before departure. Flights under 6 hours are booked in economy class. Flights of 6 hours or longer may be booked in premium economy. Business class is only allowed with written approval from the Finance Director. 2. Hotel limits Hotel stays are capped per night. The cap is 140 USD in Tier 1 cities (for example Singapore, London, Hamburg) and 95 USD in all other cities. Anything above the cap is paid by the employee unless the travel desk confirms that no cheaper hotel was available. 3. Daily allowance for meals Employees receive a meal allowance of 35 USD per day on domestic trips and 60 USD per day on international trips. The allowance is paid per day away and does not need receipts. Alcohol is never reimbursed. 4.",
+        "[03_working_arrangements.pdf]\nThe company does not allow retaliation against anyone who raises a concern in good faith. 8. Use of company devices Company laptops are for work use. Personal use is permitted in small amounts as long as it does not breach the IT Security rules. Lost or stolen devices must be reported to IT within 4 hours. Employees must not install unlicensed software. 9. Outside work and conflicts of interest Employees must declare any paid outside work to HR before starting. Outside work in the shipping or marine supply industry is not allowed while employed. Gifts from suppliers above 50 USD in value must be reported to the line manager and declined or handed to HR. 10. Dress code Business casual is the standard in the office. Smart business dress is expected when meeting customers, port authorities or vessel owners. Safety footwear and a helmet are mandatory on any ship or terminal visit.",
+        "[03_working_arrangements.pdf]\nExtra hours worked with prior line manager approval are given back as time off in lieu, taken within 30 days. Sick leave taken while working remotely follows the same rules as sick leave in the office, which are in the Leave Policy. 5. Probation and confirmation New employees have a probation period of 6 months. A review takes place at 3 months and at 6 months. During probation either side can end employment with 30 days of notice. 6. Notice period After confirmation the notice period is 60 days for both the employee and the company. Managers and above have a notice period of 90 days. The company may agree to a shorter notice period in writing. Unused annual leave is not automatically offset against the notice period. 7. Conduct and harassment Harbourline Marine does not tolerate harassment or discrimination. A complaint can be raised with HR or through the ethics hotline. Formal complaints should be raised within 90 days of the incident, though HR will look at older complaints when there is a good reason for the delay.",
+        "[03_working_arrangements.pdf]\nHarbourline Marine Services - Working Arrangements and Conduct Version 4.0, effective 1 February 2026. Applies to all shore-based employees. 1. Working hours The standard working week is 40 hours, Monday to Friday. Core hours are 10:00 to 16:00, during which employees are expected to be reachable. Outside core hours start and finish times are flexible by agreement with the line manager. 2. Hybrid working Employees work from the office at least 3 days per week. Teams agree their anchor days at the start of each quarter. Employees on probation work from the office at least 4 days per week. Exceptions need the written agreement of the department head. 3. Working from another country Working remotely from outside the country of employment is allowed for up to 20 days in a calendar year. It needs approval from the line manager and HR at least 14 days in advance, because of tax and visa rules. Employees remain responsible for a secure internet connection and for following the IT Security rules. 4. Overtime Shore staff are not paid for overtime."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "iteration": 1,
+    "score_before": {
+      "pass_rate": 0.917,
+      "mean_score": 0.917
+    },
+    "failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_raise_min_coverage",
+        "category": "hallucination",
+        "what": "retrieval.min_coverage 0.3 -> 0.45 (weakly supported questions are refused without calling the model)"
+      }
+    ],
+    "why": "dominant failure categories were hallucination (1), wrong_refusal (1)",
+    "failures_addressed": [
+      "c31"
+    ],
+    "score_after": {
+      "pass_rate": 0.833,
+      "mean_score": 0.833
+    },
+    "failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 0,
+      "wrong_refusal": 4
+    },
+    "newly_fixed": [
+      "c31"
+    ],
+    "newly_broken": [
+      "c03",
+      "c19",
+      "c21"
+    ],
+    "accepted": false,
+    "seconds": 0.0,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  },
+  {
+    "iteration": 2,
+    "score_before": {
+      "pass_rate": 0.917,
+      "mean_score": 0.917
+    },
+    "failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_strict_grounding",
+        "category": "hallucination",
+        "what": "added strict grounding + 'refuse when only mentioned in passing' rules to the extra_rules section"
+      }
+    ],
+    "why": "dominant failure categories were hallucination (1), wrong_refusal (1)",
+    "failures_addressed": [
+      "c31"
+    ],
+    "score_after": {
+      "pass_rate": 0.917,
+      "mean_score": 0.917
+    },
+    "failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [],
+    "accepted": false,
+    "seconds": 39.3,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  },
+  {
+    "iteration": 3,
+    "score_before": {
+      "pass_rate": 0.917,
+      "mean_score": 0.917
+    },
+    "failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_refusal_examples",
+        "category": "hallucination",
+        "what": "added 1 worked refusal examples (generated fresh, similarity-checked against the eval set to avoid leakage)"
+      }
+    ],
+    "why": "dominant failure categories were hallucination (1), wrong_refusal (1)",
+    "failures_addressed": [
+      "c31"
+    ],
+    "score_after": {
+      "pass_rate": 0.917,
+      "mean_score": 0.917
+    },
+    "failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [],
+    "accepted": false,
+    "seconds": 67.1,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  }
+]

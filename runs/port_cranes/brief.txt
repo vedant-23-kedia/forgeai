@@ -1,0 +1,1 @@
+Build an assistant for crane operators and shift supervisors at Eastgate Container Terminal. It should answer questions from our crane operations procedure, such as wind limits, stowing, rain and visibility rules, and shift handover. Before a lift they should also be able to ask it for the current wind and weather conditions in Rotterdam.

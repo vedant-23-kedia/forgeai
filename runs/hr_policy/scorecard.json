@@ -1,0 +1,290 @@
+{
+  "dev": [
+    {
+      "step": "baseline",
+      "n": 24,
+      "passed": 22,
+      "pass_rate": 0.917,
+      "mean_score": 0.917,
+      "by_type": {
+        "answerable": {
+          "n": 11,
+          "passed": 11,
+          "rate": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "ambiguous": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.67
+        },
+        "out_of_scope": {
+          "n": 7,
+          "passed": 6,
+          "rate": 0.86
+        }
+      },
+      "failures_by_category": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 1,
+        "wrong_refusal": 1
+      }
+    },
+    {
+      "step": "iteration_1",
+      "accepted": false,
+      "n": 24,
+      "passed": 20,
+      "pass_rate": 0.833,
+      "mean_score": 0.833,
+      "by_type": {
+        "answerable": {
+          "n": 11,
+          "passed": 10,
+          "rate": 0.91
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.67
+        },
+        "ambiguous": {
+          "n": 3,
+          "passed": 1,
+          "rate": 0.33
+        },
+        "out_of_scope": {
+          "n": 7,
+          "passed": 7,
+          "rate": 1.0
+        }
+      },
+      "failures_by_category": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 0,
+        "wrong_refusal": 4
+      }
+    },
+    {
+      "step": "iteration_2",
+      "accepted": false,
+      "n": 24,
+      "passed": 22,
+      "pass_rate": 0.917,
+      "mean_score": 0.917,
+      "by_type": {
+        "answerable": {
+          "n": 11,
+          "passed": 11,
+          "rate": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "ambiguous": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.67
+        },
+        "out_of_scope": {
+          "n": 7,
+          "passed": 6,
+          "rate": 0.86
+        }
+      },
+      "failures_by_category": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 1,
+        "wrong_refusal": 1
+      }
+    },
+    {
+      "step": "iteration_3",
+      "accepted": false,
+      "n": 24,
+      "passed": 22,
+      "pass_rate": 0.917,
+      "mean_score": 0.917,
+      "by_type": {
+        "answerable": {
+          "n": 11,
+          "passed": 11,
+          "rate": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        },
+        "ambiguous": {
+          "n": 3,
+          "passed": 2,
+          "rate": 0.67
+        },
+        "out_of_scope": {
+          "n": 7,
+          "passed": 6,
+          "rate": 0.86
+        }
+      },
+      "failures_by_category": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 1,
+        "wrong_refusal": 1
+      }
+    }
+  ],
+  "holdout": {
+    "baseline": {
+      "n": 11,
+      "passed": 10,
+      "pass_rate": 0.909,
+      "mean_score": 0.909,
+      "by_type": {
+        "answerable": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        },
+        "multi_doc": {
+          "n": 1,
+          "passed": 1,
+          "rate": 1.0
+        },
+        "ambiguous": {
+          "n": 2,
+          "passed": 1,
+          "rate": 0.5
+        },
+        "out_of_scope": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        }
+      },
+      "failures_by_category": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 0,
+        "wrong_refusal": 1
+      }
+    },
+    "final": {
+      "n": 11,
+      "passed": 10,
+      "pass_rate": 0.909,
+      "mean_score": 0.909,
+      "by_type": {
+        "answerable": {
+          "n": 5,
+          "passed": 5,
+          "rate": 1.0
+        },
+        "multi_doc": {
+          "n": 1,
+          "passed": 1,
+          "rate": 1.0
+        },
+        "ambiguous": {
+          "n": 2,
+          "passed": 1,
+          "rate": 0.5
+        },
+        "out_of_scope": {
+          "n": 3,
+          "passed": 3,
+          "rate": 1.0
+        }
+      },
+      "failures_by_category": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 0,
+        "wrong_refusal": 1
+      }
+    }
+  },
+  "tournament": {
+    "winner": "strict_quote",
+    "candidates": [
+      {
+        "strategy": "plain",
+        "pass_rate": 0.875,
+        "mean_score": 0.902,
+        "prompt_chars": 1512,
+        "failures": {
+          "retrieval_miss": 0,
+          "prompt_defect": 1,
+          "hallucination": 1,
+          "wrong_refusal": 1
+        }
+      },
+      {
+        "strategy": "checklist",
+        "pass_rate": 0.833,
+        "mean_score": 0.873,
+        "prompt_chars": 1708,
+        "failures": {
+          "retrieval_miss": 0,
+          "prompt_defect": 2,
+          "hallucination": 1,
+          "wrong_refusal": 1
+        }
+      },
+      {
+        "strategy": "strict_quote",
+        "pass_rate": 0.917,
+        "mean_score": 0.917,
+        "prompt_chars": 1737,
+        "failures": {
+          "retrieval_miss": 0,
+          "prompt_defect": 0,
+          "hallucination": 1,
+          "wrong_refusal": 1
+        }
+      }
+    ]
+  },
+  "judge_self_test": {
+    "controls": {
+      "good": {
+        "n": 7,
+        "correct": 7,
+        "rate": 1.0
+      },
+      "wrong": {
+        "n": 7,
+        "correct": 7,
+        "rate": 1.0
+      },
+      "padded_wrong": {
+        "n": 7,
+        "correct": 7,
+        "rate": 1.0
+      },
+      "fact_first": {
+        "n": 7,
+        "correct": 7,
+        "rate": 1.0
+      },
+      "fact_last": {
+        "n": 7,
+        "correct": 7,
+        "rate": 1.0
+      }
+    },
+    "overall_accuracy": 1.0,
+    "n_checks": 35,
+    "note": "good/fact_first/fact_last should pass; wrong/padded_wrong should fail. fact_first vs fact_last checks position bias, padded_wrong checks verbosity bias."
+  }
+}

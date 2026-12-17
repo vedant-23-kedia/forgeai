@@ -1,0 +1,41 @@
+{
+  "winner": "strict_quote",
+  "candidates": [
+    {
+      "strategy": "plain",
+      "pass_rate": 0.81,
+      "mean_score": 0.877,
+      "prompt_chars": 2349,
+      "failures": {
+        "retrieval_miss": 1,
+        "prompt_defect": 2,
+        "hallucination": 0,
+        "wrong_refusal": 1
+      }
+    },
+    {
+      "strategy": "checklist",
+      "pass_rate": 0.81,
+      "mean_score": 0.863,
+      "prompt_chars": 2644,
+      "failures": {
+        "retrieval_miss": 1,
+        "prompt_defect": 1,
+        "hallucination": 1,
+        "wrong_refusal": 1
+      }
+    },
+    {
+      "strategy": "strict_quote",
+      "pass_rate": 0.857,
+      "mean_score": 0.911,
+      "prompt_chars": 2310,
+      "failures": {
+        "retrieval_miss": 1,
+        "prompt_defect": 1,
+        "hallucination": 0,
+        "wrong_refusal": 1
+      }
+    }
+  ]
+}

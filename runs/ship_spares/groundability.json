@@ -1,0 +1,108 @@
+{
+  "topics": [
+    {
+      "topic": "Part availability",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": "csv_lookup",
+      "evidence": "Expedited shipment (air freight, dispatched within 48 hours) carries a surcharge of 18 percent of the order value. Expedited shipment is only available for parts that are in stock at Rotterdam.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "supplier_nordmar_terms.pdf#3"
+    },
+    {
+      "topic": "Prices",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": null,
+      "evidence": "unit_price_usd: 11800.0",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "spares_catalogue.csv#r3"
+    },
+    {
+      "topic": "Supplier terms",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": "csv_lookup",
+      "evidence": "Payment is due 30 days net from the invoice date. No prompt payment discount is offered. A discount of 5 percent applies to any single order with a value above 20,000 USD before freight. For orders between 8,000 USD and 20,000 USD the discount is 2 percent.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "supplier_pacifica_terms.pdf#1"
+    },
+    {
+      "topic": "Approval process",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "supported",
+      "coverage": 0.337,
+      "tool": null,
+      "evidence": "Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+      "reason": "documents cover it (coverage 0.34, quote verified)",
+      "top_chunk": "procurement_procedure.pdf#6"
+    },
+    {
+      "topic": "Order totals",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "tool",
+      "coverage": 0.038,
+      "tool": "calculator",
+      "evidence": "Freight is free for orders above 5,000 USD to any port in Europe or the Mediterranean. For smaller orders freight is charged at 6 percent of the order value, with a minimum of 150 USD.",
+      "reason": "handled by the calculator tool (documents alone: unsupported, coverage 0.04)",
+      "top_chunk": "supplier_nordmar_terms.pdf#2"
+    },
+    {
+      "topic": "Lead times",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "supported",
+      "coverage": 1.0,
+      "tool": "csv_lookup",
+      "evidence": "parts in stock at Rotterdam are dispatched within 3 working days. Parts that are not in stock are made to order and take the lead time shown in the catalogue, counted from the date Nordmar confirms the purchase order.",
+      "reason": "documents cover it (coverage 1.00, quote verified)",
+      "top_chunk": "supplier_pacifica_terms.pdf#4"
+    },
+    {
+      "topic": "Open purchase order status",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "unsupported",
+      "coverage": 0.195,
+      "tool": null,
+      "evidence": "In-stock items are dispatched within 2 working days of the purchase order. Items that are not in stock follow the lead time in the catalogue, counted from the date of confirmation.",
+      "reason": "nothing usable in the documents (coverage 0.20); What specific details about the purchase order status are not covered by these excerpts.",
+      "top_chunk": "procurement_procedure.pdf#1"
+    },
+    {
+      "topic": "Catalogue information",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "unsupported",
+      "coverage": 0.059,
+      "tool": null,
+      "evidence": "In-stock items are dispatched within 2 working days of the purchase order. Items that are not in stock follow the lead time in the catalogue, counted from the date of confirmation.",
+      "reason": "nothing usable in the documents (coverage 0.06); information about lead times for out-of-stock items",
+      "top_chunk": "supplier_pacifica_terms.pdf#4"
+    }
+  ],
+  "unsupported": [
+    {
+      "topic": "Open purchase order status",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "unsupported",
+      "coverage": 0.195,
+      "tool": null,
+      "evidence": "In-stock items are dispatched within 2 working days of the purchase order. Items that are not in stock follow the lead time in the catalogue, counted from the date of confirmation.",
+      "reason": "nothing usable in the documents (coverage 0.20); What specific details about the purchase order status are not covered by these excerpts.",
+      "top_chunk": "procurement_procedure.pdf#1"
+    },
+    {
+      "topic": "Catalogue information",
+      "quote": "It should also work out order totals including discounts and freight",
+      "status": "unsupported",
+      "coverage": 0.059,
+      "tool": null,
+      "evidence": "In-stock items are dispatched within 2 working days of the purchase order. Items that are not in stock follow the lead time in the catalogue, counted from the date of confirmation.",
+      "reason": "nothing usable in the documents (coverage 0.06); information about lead times for out-of-stock items",
+      "top_chunk": "supplier_pacifica_terms.pdf#4"
+    }
+  ],
+  "partial": [],
+  "abort": false
+}

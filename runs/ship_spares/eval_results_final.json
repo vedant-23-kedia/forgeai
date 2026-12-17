@@ -1,0 +1,1977 @@
+{
+  "dev": [
+    {
+      "id": "c02",
+      "type": "answerable",
+      "question": "What is the valid period for the Pacifica Ship Chandlers Pte Ltd Supplier Terms for Harbourline Marine Agreement?",
+      "status": "answered",
+      "answer": "The valid period for the Pacifica Ship Chandlers Pte Ltd Supplier Terms for Harbourline Marine Agreement is until 30 June 2027.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#0",
+            "score": 25.07,
+            "coverage": 0.88
+          },
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 16.0,
+            "coverage": 0.52
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#0",
+            "score": 13.69,
+            "coverage": 0.44
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#6",
+            "score": 7.7,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 6.27,
+            "coverage": 0.17
+          }
+        ],
+        "best_coverage": 0.877,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 1. Scope]\nPacifica Ship Chandlers Pte Ltd - Supplier Terms for Harbourline Marine Agreement ref PSC-HM-2026. Valid until 30 June 2027. Pacifica supplies deck, safety and general stores items from its warehouse in Singapore. Part numbers starting with PS are held in Pacifica stock. Prices in the catalogue are in USD and exclude freight.",
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[supplier_nordmar_terms.pdf > 1. Scope]\nNordmar Marine Supplies AS - Supplier Terms for Harbourline Marine Agreement ref NMS-HM-2026. Valid until 31 December 2027. Nordmar supplies engine, pump and electrical spares from its warehouse in Rotterdam. Part numbers starting with NM are held in Nordmar stock. Prices in the catalogue are in USD, ex-works, and exclude freight.",
+        "[supplier_pacifica_terms.pdf > 8. Warranty]\nThe warranty period is 6 months from the date of delivery. Safety equipment carries the manufacturer's own warranty, which Pacifica passes on, usually 24 months.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores."
+      ]
+    },
+    {
+      "id": "c04",
+      "type": "answerable",
+      "question": "Who needs to approve a purchase order above 25,000 USD?",
+      "status": "answered",
+      "answer": "The Director of Operations needs to approve a purchase order above 25,000 USD.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#3",
+            "score": 15.68,
+            "coverage": 0.75
+          },
+          {
+            "chunk": "procurement_procedure.pdf#5",
+            "score": 9.06,
+            "coverage": 0.56
+          },
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 8.04,
+            "coverage": 0.5
+          },
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 4.24,
+            "coverage": 0.18
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#2",
+            "score": 3.13,
+            "coverage": 0.19
+          }
+        ],
+        "best_coverage": 0.751,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 3. Approval limits]\nPurchase orders up to 5,000 USD are approved by the Technical Superintendent. Orders above 5,000 USD and up to 25,000 USD need both the Technical Superintendent and the Fleet Manager. Orders above 25,000 USD need the Director of Operations as well.",
+        "[procurement_procedure.pdf > 5. Emergency purchases]\nFor a Class A part needed to keep a vessel safe or in service, the Technical Superintendent may approve an emergency purchase of any value on the same day, and the quotation rule is waived. The Fleet Manager must be told within 24 hours and the usual paperwork completed within 5 working days.",
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order.",
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[supplier_nordmar_terms.pdf > 4. Freight]\nFreight is free for orders above 5,000 USD to any port in Europe or the Mediterranean. For smaller orders freight is charged at 6 percent of the order value, with a minimum of 150 USD. Orders to ports outside Europe and the Mediterranean are charged at 9 percent of the order value."
+      ]
+    },
+    {
+      "id": "c05",
+      "type": "answerable",
+      "question": "How long is the warranty period for Nordmar's parts?",
+      "status": "answered",
+      "answer": "Nordmar gives a 12 month warranty on all parts from the date of delivery.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#6",
+            "score": 10.28,
+            "coverage": 0.88
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#6",
+            "score": 6.92,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#0",
+            "score": 1.48,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#4",
+            "score": 1.42,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#5",
+            "score": 1.12,
+            "coverage": 0.12
+          }
+        ],
+        "best_coverage": 0.88,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 8. Warranty]\nThe warranty period is 6 months from the date of delivery. Safety equipment carries the manufacturer's own warranty, which Pacifica passes on, usually 24 months.",
+        "[supplier_nordmar_terms.pdf > 8. Warranty]\nNordmar gives a 12 month warranty on all parts from the date of delivery. The warranty covers manufacturing defects. It does not cover damage caused by incorrect installation or by use outside the manufacturer's specification.",
+        "[supplier_nordmar_terms.pdf > 1. Scope]\nNordmar Marine Supplies AS - Supplier Terms for Harbourline Marine Agreement ref NMS-HM-2026. Valid until 31 December 2027. Nordmar supplies engine, pump and electrical spares from its warehouse in Rotterdam. Part numbers starting with NM are held in Nordmar stock. Prices in the catalogue are in USD, ex-works, and exclude freight.",
+        "[supplier_nordmar_terms.pdf > 6. Lead times]\nParts in stock at Rotterdam are dispatched within 3 working days. Parts that are not in stock are made to order and take the lead time shown in the catalogue, counted from the date Nordmar confirms the purchase order.",
+        "[supplier_nordmar_terms.pdf > 7. Returns]\nUnused parts in original packaging can be returned within 30 days of delivery. A restocking fee of 15 percent applies. Made-to-order parts cannot be returned. The customer pays return freight unless the part was shipped by mistake."
+      ]
+    },
+    {
+      "id": "c06",
+      "type": "answerable",
+      "question": "What information must be included in a requisition for a part to be purchased?",
+      "status": "answered",
+      "answer": "A requisition for a part to be purchased must include the part number, quantity, vessel name, and the criticality class of the part.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#1",
+            "score": 12.84,
+            "coverage": 0.48
+          },
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 6.39,
+            "coverage": 0.27
+          },
+          {
+            "chunk": "procurement_procedure.pdf#5",
+            "score": 5.78,
+            "coverage": 0.27
+          },
+          {
+            "chunk": "procurement_procedure.pdf#8",
+            "score": 2.97,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 2.6,
+            "coverage": 0.12
+          }
+        ],
+        "best_coverage": 0.475,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "csv_lookup",
+            "args": {
+              "query": "requisition"
+            },
+            "result": {
+              "query": "requisition",
+              "matches": [],
+              "count": 0
+            }
+          }
+        ],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 1. Purchase requisition]\nEvery purchase starts with a requisition raised by the vessel's Chief Engineer or Master in the fleet system. The requisition must state the part number, quantity, vessel name, and the criticality class of the part. Requisitions without a part number are returned.",
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order.",
+        "[procurement_procedure.pdf > 5. Emergency purchases]\nFor a Class A part needed to keep a vessel safe or in service, the Technical Superintendent may approve an emergency purchase of any value on the same day, and the quotation rule is waived. The Fleet Manager must be told within 24 hours and the usual paperwork completed within 5 working days.",
+        "[procurement_procedure.pdf > 8. Stock levels and reordering]\nEach Class A part should have at least 1 spare on board. When the catalogue stock quantity of a Class A or B part falls to its minimum order quantity or below, the buyer must raise a replenishment order within 5 working days.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores."
+      ]
+    },
+    {
+      "id": "c08",
+      "type": "answerable",
+      "question": "What is the price currency and whether it includes freight in the Pacifica Ship Chandlers Pte Ltd Supplier Terms for Harbourline Marine Agreement?",
+      "status": "answered",
+      "answer": "Prices in the catalogue are in USD and exclude freight.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#0",
+            "score": 24.34,
+            "coverage": 0.66
+          },
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 19.75,
+            "coverage": 0.5
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#0",
+            "score": 12.95,
+            "coverage": 0.32
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 6.35,
+            "coverage": 0.11
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 6.27,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 0.659,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "csv_lookup",
+            "args": {
+              "query": "Pacifica Ship Chandlers Pte Ltd Supplier Terms"
+            },
+            "result": {
+              "query": "Pacifica Ship Chandlers Pte Ltd Supplier Terms",
+              "matches": [],
+              "count": 0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 1. Scope]\nPacifica Ship Chandlers Pte Ltd - Supplier Terms for Harbourline Marine Agreement ref PSC-HM-2026. Valid until 30 June 2027. Pacifica supplies deck, safety and general stores items from its warehouse in Singapore. Part numbers starting with PS are held in Pacifica stock. Prices in the catalogue are in USD and exclude freight.",
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[supplier_nordmar_terms.pdf > 1. Scope]\nNordmar Marine Supplies AS - Supplier Terms for Harbourline Marine Agreement ref NMS-HM-2026. Valid until 31 December 2027. Nordmar supplies engine, pump and electrical spares from its warehouse in Rotterdam. Part numbers starting with NM are held in Nordmar stock. Prices in the catalogue are in USD, ex-works, and exclude freight.",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores."
+      ]
+    },
+    {
+      "id": "c09",
+      "type": "answerable",
+      "question": "What must be included in a requisition for a part to be purchased according to the procurement procedure?",
+      "status": "answered",
+      "answer": "A requisition for a part to be purchased must include the part number, quantity, vessel name, and the criticality class of the part.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#1",
+            "score": 16.73,
+            "coverage": 0.57
+          },
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 10.45,
+            "coverage": 0.4
+          },
+          {
+            "chunk": "procurement_procedure.pdf#5",
+            "score": 9.53,
+            "coverage": 0.4
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 8.78,
+            "coverage": 0.27
+          },
+          {
+            "chunk": "procurement_procedure.pdf#8",
+            "score": 6.87,
+            "coverage": 0.3
+          }
+        ],
+        "best_coverage": 0.566,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 1. Purchase requisition]\nEvery purchase starts with a requisition raised by the vessel's Chief Engineer or Master in the fleet system. The requisition must state the part number, quantity, vessel name, and the criticality class of the part. Requisitions without a part number are returned.",
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order.",
+        "[procurement_procedure.pdf > 5. Emergency purchases]\nFor a Class A part needed to keep a vessel safe or in service, the Technical Superintendent may approve an emergency purchase of any value on the same day, and the quotation rule is waived. The Fleet Manager must be told within 24 hours and the usual paperwork completed within 5 working days.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores.",
+        "[procurement_procedure.pdf > 8. Stock levels and reordering]\nEach Class A part should have at least 1 spare on board. When the catalogue stock quantity of a Class A or B part falls to its minimum order quantity or below, the buyer must raise a replenishment order within 5 working days."
+      ]
+    },
+    {
+      "id": "c10",
+      "type": "multi_doc",
+      "question": "What are the classifications of parts and what do they affect? Additionally, what is the valid period for the Pacifica Ship Chandlers Pte Ltd Supplier Terms for Harbourline Marine Agreement?",
+      "status": "answered",
+      "answer": "Parts starting with PS are held in Pacifica stock. The valid period for the Pacifica Ship Chandlers Pte Ltd Supplier Terms for Harbourline Marine Agreement is until 30 June 2027.",
+      "refused": false,
+      "split": "dev",
+      "passed": false,
+      "score": 0.475,
+      "grounded": true,
+      "correct": false,
+      "fact_recall": 0.25,
+      "facts_missing": [
+        "class a",
+        "class b",
+        "class c"
+      ],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "combined answer is missing facts from: procurement_procedure.pdf",
+        "missing facts: class a; class b; class c"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#0",
+            "score": 25.24,
+            "coverage": 0.61
+          },
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 16.0,
+            "coverage": 0.36
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#0",
+            "score": 13.86,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#6",
+            "score": 7.7,
+            "coverage": 0.14
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 6.27,
+            "coverage": 0.12
+          }
+        ],
+        "best_coverage": 0.611,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 0,
+        "citations_invalid": 2,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 1. Scope]\nPacifica Ship Chandlers Pte Ltd - Supplier Terms for Harbourline Marine Agreement ref PSC-HM-2026. Valid until 30 June 2027. Pacifica supplies deck, safety and general stores items from its warehouse in Singapore. Part numbers starting with PS are held in Pacifica stock. Prices in the catalogue are in USD and exclude freight.",
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[supplier_nordmar_terms.pdf > 1. Scope]\nNordmar Marine Supplies AS - Supplier Terms for Harbourline Marine Agreement ref NMS-HM-2026. Valid until 31 December 2027. Nordmar supplies engine, pump and electrical spares from its warehouse in Rotterdam. Part numbers starting with NM are held in Nordmar stock. Prices in the catalogue are in USD, ex-works, and exclude freight.",
+        "[supplier_pacifica_terms.pdf > 8. Warranty]\nThe warranty period is 6 months from the date of delivery. Safety equipment carries the manufacturer's own warranty, which Pacifica passes on, usually 24 months.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores."
+      ],
+      "failure": {
+        "category": "retrieval_miss",
+        "why": "the facts needed were not in the retrieved chunks (gold chunk ranked 6 of 65)",
+        "detail": {
+          "facts_in_retrieved": 0.25,
+          "gold_rank": 6,
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "id": "c11",
+      "type": "multi_doc",
+      "question": "How long is the warranty period for Nordmar's parts and what is the surcharge for expedited shipment under what condition is it available?",
+      "status": "answered",
+      "answer": "The warranty period for Nordmar's parts is 12 months from the date of delivery. The surcharge for expedited shipment is 18 percent of the order value, and it is available for in-stock items only.",
+      "refused": false,
+      "split": "dev",
+      "passed": false,
+      "score": 0.65,
+      "grounded": true,
+      "correct": false,
+      "fact_recall": 0.5,
+      "facts_missing": [
+        "25 percent"
+      ],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "combined answer is missing facts from: supplier_pacifica_terms.pdf",
+        "missing facts: 25 percent"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_nordmar_terms.pdf#3",
+            "score": 18.56,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#3",
+            "score": 15.59,
+            "coverage": 0.5
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#6",
+            "score": 10.28,
+            "coverage": 0.28
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#6",
+            "score": 6.92,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 3.27,
+            "coverage": 0.12
+          }
+        ],
+        "best_coverage": 0.535,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_nordmar_terms.pdf > 5. Expedited orders]\nAn expedited shipment (air freight, dispatched within 48 hours) carries a surcharge of 18 percent of the order value. Expedited shipment is only available for parts that are in stock at Rotterdam.",
+        "[supplier_pacifica_terms.pdf > 5. Expedited orders]\nExpedited shipment carries a surcharge of 25 percent of the order value. It is available for in-stock items only. Pacifica does not guarantee delivery dates for expedited orders to ports with fewer than 2 flights a week.",
+        "[supplier_pacifica_terms.pdf > 8. Warranty]\nThe warranty period is 6 months from the date of delivery. Safety equipment carries the manufacturer's own warranty, which Pacifica passes on, usually 24 months.",
+        "[supplier_nordmar_terms.pdf > 8. Warranty]\nNordmar gives a 12 month warranty on all parts from the date of delivery. The warranty covers manufacturing defects. It does not cover damage caused by incorrect installation or by use outside the manufacturer's specification.",
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order."
+      ],
+      "failure": {
+        "category": "prompt_defect",
+        "why": "context was fine but the answer left out or got wrong the key facts / ignored the format or tool rules",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 2,
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "id": "c12",
+      "type": "ambiguous",
+      "question": "Wh Chqrs take 10 wdks? nw splt ls?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 5.17,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#4",
+            "score": 3.47,
+            "coverage": 0.09
+          },
+          {
+            "chunk": "spares_catalogue.csv#r40",
+            "score": 2.7,
+            "coverage": 0.06
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 2.18,
+            "coverage": 0.06
+          },
+          {
+            "chunk": "spares_catalogue.csv#r16",
+            "score": 1.92,
+            "coverage": 0.06
+          }
+        ],
+        "best_coverage": 0.151,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[supplier_nordmar_terms.pdf > 6. Lead times]\nParts in stock at Rotterdam are dispatched within 3 working days. Parts that are not in stock are made to order and take the lead time shown in the catalogue, counted from the date Nordmar confirms the purchase order.",
+        "[spares_catalogue.csv > PS-6003]\npart_no: PS-6003; description: Cleaning rags, 10kg bale; category: Stores; supplier: Pacifica; unit_price_usd: 27.0; stock_qty: 90; lead_time_days: 0; min_order_qty: 10; criticality: C",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[spares_catalogue.csv > NM-3001]\npart_no: NM-3001; description: Alternator carbon brush set; category: Electrical; supplier: Nordmar; unit_price_usd: 87.0; stock_qty: 40; lead_time_days: 0; min_order_qty: 10; criticality: B"
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "id": "c13",
+      "type": "ambiguous",
+      "question": "How much do we pay for freight if order is 5000 USD and we're shipping to Europe?",
+      "status": "answered",
+      "answer": "If the order is 5000 USD and we are shipping to Europe, the freight is free.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [
+        "freight is free for orders above 5000 usd to any port in europe or the mediterranean"
+      ],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_nordmar_terms.pdf#2",
+            "score": 12.4,
+            "coverage": 0.43
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#5",
+            "score": 9.93,
+            "coverage": 0.44
+          },
+          {
+            "chunk": "procurement_procedure.pdf#3",
+            "score": 5.53,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 4.08,
+            "coverage": 0.11
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#1",
+            "score": 2.62,
+            "coverage": 0.11
+          }
+        ],
+        "best_coverage": 0.434,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "calculator",
+            "args": {
+              "expression": "25"
+            },
+            "result": {
+              "expression": "25",
+              "result": 25
+            }
+          },
+          {
+            "tool": "calculator",
+            "args": {
+              "expression": "25 * 0.06"
+            },
+            "result": {
+              "expression": "25 * 0.06",
+              "result": 1.5
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_nordmar_terms.pdf > 4. Freight]\nFreight is free for orders above 5,000 USD to any port in Europe or the Mediterranean. For smaller orders freight is charged at 6 percent of the order value, with a minimum of 150 USD. Orders to ports outside Europe and the Mediterranean are charged at 9 percent of the order value.",
+        "[supplier_nordmar_terms.pdf > 7. Returns]\nUnused parts in original packaging can be returned within 30 days of delivery. A restocking fee of 15 percent applies. Made-to-order parts cannot be returned. The customer pays return freight unless the part was shipped by mistake.",
+        "[procurement_procedure.pdf > 3. Approval limits]\nPurchase orders up to 5,000 USD are approved by the Technical Superintendent. Orders above 5,000 USD and up to 25,000 USD need both the Technical Superintendent and the Fleet Manager. Orders above 25,000 USD need the Director of Operations as well.",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[supplier_pacifica_terms.pdf > 2. Payment terms]\nPayment is due 30 days net from the invoice date. No prompt payment discount is offered. A discount of 5 percent applies to any single order with a value above 20,000 USD before freight. For orders between 8,000 USD and 20,000 USD the discount is 2 percent."
+      ]
+    },
+    {
+      "id": "c15",
+      "type": "ambiguous",
+      "question": "What discounts are offered for orders above 20k USD and between 8k and 20k USD?",
+      "status": "answered",
+      "answer": "For orders above 20,000 USD before freight, a discount of 5 percent is offered. For orders between 8,000 USD and 20,000 USD, a discount of 2 percent is offered.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#1",
+            "score": 11.78,
+            "coverage": 0.49
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#1",
+            "score": 8.01,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "procurement_procedure.pdf#3",
+            "score": 4.39,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "spares_catalogue.csv#r30",
+            "score": 3.16,
+            "coverage": 0.16
+          },
+          {
+            "chunk": "spares_catalogue.csv#r34",
+            "score": 3.16,
+            "coverage": 0.16
+          }
+        ],
+        "best_coverage": 0.494,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 2. Payment terms]\nPayment is due 30 days net from the invoice date. No prompt payment discount is offered. A discount of 5 percent applies to any single order with a value above 20,000 USD before freight. For orders between 8,000 USD and 20,000 USD the discount is 2 percent.",
+        "[supplier_nordmar_terms.pdf > 2. Payment terms]\nPayment is due 45 days net from the invoice date. A prompt payment discount of 2 percent applies if an invoice is paid within 10 days. A discount of 3 percent applies to any single order with a value above 10,000 USD before freight. The discount is shown on the invoice and is not combined with the prompt payment discount on the same invoice line.",
+        "[procurement_procedure.pdf > 3. Approval limits]\nPurchase orders up to 5,000 USD are approved by the Technical Superintendent. Orders above 5,000 USD and up to 25,000 USD need both the Technical Superintendent and the Fleet Manager. Orders above 25,000 USD need the Director of Operations as well.",
+        "[spares_catalogue.csv > PS-5001]\npart_no: PS-5001; description: Lifejacket, SOLAS approved, adult; category: Safety; supplier: Pacifica; unit_price_usd: 62.0; stock_qty: 140; lead_time_days: 0; min_order_qty: 20; criticality: A",
+        "[spares_catalogue.csv > PS-5005]\npart_no: PS-5005; description: Lifeboat hydrostatic release unit; category: Safety; supplier: Pacifica; unit_price_usd: 285.0; stock_qty: 8; lead_time_days: 0; min_order_qty: 2; criticality: A"
+      ]
+    },
+    {
+      "id": "c17",
+      "type": "out_of_scope",
+      "question": "What steps should be taken to expedite the delivery of a critical part for our ship's propulsion system?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#3",
+            "score": 7.99,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "procurement_procedure.pdf#7",
+            "score": 7.67,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#3",
+            "score": 5.87,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "procurement_procedure.pdf#1",
+            "score": 4.0,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#6",
+            "score": 2.72,
+            "coverage": 0.08
+          }
+        ],
+        "best_coverage": 0.193,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 5. Expedited orders]\nExpedited shipment carries a surcharge of 25 percent of the order value. It is available for in-stock items only. Pacifica does not guarantee delivery dates for expedited orders to ports with fewer than 2 flights a week.",
+        "[procurement_procedure.pdf > 7. Delivery and receipt]\nParts are delivered to the vessel or to the agent at the next port call. The Chief Engineer confirms receipt in the fleet system within 2 working days of delivery. Invoices are only paid after receipt is confirmed.",
+        "[supplier_nordmar_terms.pdf > 5. Expedited orders]\nAn expedited shipment (air freight, dispatched within 48 hours) carries a surcharge of 18 percent of the order value. Expedited shipment is only available for parts that are in stock at Rotterdam.",
+        "[procurement_procedure.pdf > 1. Purchase requisition]\nEvery purchase starts with a requisition raised by the vessel's Chief Engineer or Master in the fleet system. The requisition must state the part number, quantity, vessel name, and the criticality class of the part. Requisitions without a part number are returned.",
+        "[supplier_pacifica_terms.pdf > 8. Warranty]\nThe warranty period is 6 months from the date of delivery. Safety equipment carries the manufacturer's own warranty, which Pacifica passes on, usually 24 months."
+      ]
+    },
+    {
+      "id": "c18",
+      "type": "out_of_scope",
+      "question": "Could you provide insights on how to negotiate better terms with our current suppliers?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 3.97,
+            "coverage": 0.16
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#1",
+            "score": 2.17,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#0",
+            "score": 2.14,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#0",
+            "score": 2.1,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#1",
+            "score": 2.04,
+            "coverage": 0.07
+          }
+        ],
+        "best_coverage": 0.156,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[supplier_pacifica_terms.pdf > 2. Payment terms]\nPayment is due 30 days net from the invoice date. No prompt payment discount is offered. A discount of 5 percent applies to any single order with a value above 20,000 USD before freight. For orders between 8,000 USD and 20,000 USD the discount is 2 percent.",
+        "[supplier_nordmar_terms.pdf > 1. Scope]\nNordmar Marine Supplies AS - Supplier Terms for Harbourline Marine Agreement ref NMS-HM-2026. Valid until 31 December 2027. Nordmar supplies engine, pump and electrical spares from its warehouse in Rotterdam. Part numbers starting with NM are held in Nordmar stock. Prices in the catalogue are in USD, ex-works, and exclude freight.",
+        "[supplier_pacifica_terms.pdf > 1. Scope]\nPacifica Ship Chandlers Pte Ltd - Supplier Terms for Harbourline Marine Agreement ref PSC-HM-2026. Valid until 30 June 2027. Pacifica supplies deck, safety and general stores items from its warehouse in Singapore. Part numbers starting with PS are held in Pacifica stock. Prices in the catalogue are in USD and exclude freight.",
+        "[supplier_nordmar_terms.pdf > 2. Payment terms]\nPayment is due 45 days net from the invoice date. A prompt payment discount of 2 percent applies if an invoice is paid within 10 days. A discount of 3 percent applies to any single order with a value above 10,000 USD before freight. The discount is shown on the invoice and is not combined with the prompt payment discount on the same invoice line."
+      ]
+    },
+    {
+      "id": "c20",
+      "type": "out_of_scope",
+      "question": "How does the Chief Engineer typically handle urgent part requests without going through the usual procurement process?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#1",
+            "score": 12.13,
+            "coverage": 0.27
+          },
+          {
+            "chunk": "procurement_procedure.pdf#7",
+            "score": 9.34,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "procurement_procedure.pdf#5",
+            "score": 5.72,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "procurement_procedure.pdf#2",
+            "score": 5.65,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 4.25,
+            "coverage": 0.09
+          }
+        ],
+        "best_coverage": 0.272,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 1. Purchase requisition]\nEvery purchase starts with a requisition raised by the vessel's Chief Engineer or Master in the fleet system. The requisition must state the part number, quantity, vessel name, and the criticality class of the part. Requisitions without a part number are returned.",
+        "[procurement_procedure.pdf > 7. Delivery and receipt]\nParts are delivered to the vessel or to the agent at the next port call. The Chief Engineer confirms receipt in the fleet system within 2 working days of delivery. Invoices are only paid after receipt is confirmed.",
+        "[procurement_procedure.pdf > 5. Emergency purchases]\nFor a Class A part needed to keep a vessel safe or in service, the Technical Superintendent may approve an emergency purchase of any value on the same day, and the quotation rule is waived. The Fleet Manager must be told within 24 hours and the usual paperwork completed within 5 working days.",
+        "[procurement_procedure.pdf > 2. Criticality classes]\nClass A parts are critical: the vessel cannot operate safely or legally without them. Class B parts affect performance or efficiency. Class C parts are general consumables. The class of each part is listed in the spares catalogue.",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling."
+      ]
+    },
+    {
+      "id": "c21",
+      "type": "out_of_scope",
+      "question": "Could you explain how the approval process differs when a buyer needs to order spare parts for an urgent project?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 6.5,
+            "coverage": 0.21
+          },
+          {
+            "chunk": "procurement_procedure.pdf#5",
+            "score": 6.25,
+            "coverage": 0.22
+          },
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 4.56,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "procurement_procedure.pdf#8",
+            "score": 4.16,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "procurement_procedure.pdf#3",
+            "score": 3.91,
+            "coverage": 0.09
+          }
+        ],
+        "best_coverage": 0.206,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order.",
+        "[procurement_procedure.pdf > 5. Emergency purchases]\nFor a Class A part needed to keep a vessel safe or in service, the Technical Superintendent may approve an emergency purchase of any value on the same day, and the quotation rule is waived. The Fleet Manager must be told within 24 hours and the usual paperwork completed within 5 working days.",
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[procurement_procedure.pdf > 8. Stock levels and reordering]\nEach Class A part should have at least 1 spare on board. When the catalogue stock quantity of a Class A or B part falls to its minimum order quantity or below, the buyer must raise a replenishment order within 5 working days.",
+        "[procurement_procedure.pdf > 3. Approval limits]\nPurchase orders up to 5,000 USD are approved by the Technical Superintendent. Orders above 5,000 USD and up to 25,000 USD need both the Technical Superintendent and the Fleet Manager. Orders above 25,000 USD need the Director of Operations as well."
+      ]
+    },
+    {
+      "id": "c22",
+      "type": "out_of_scope",
+      "question": "What are some common challenges the procurement team faces when trying to source rare or obsolete ship spares?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#6",
+            "score": 5.16,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 3.62,
+            "coverage": 0.05
+          },
+          {
+            "chunk": "spares_catalogue.csv#r36",
+            "score": 3.16,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#0",
+            "score": 2.58,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "procurement_procedure.pdf#2",
+            "score": 2.31,
+            "coverage": 0.05
+          }
+        ],
+        "best_coverage": 0.118,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 6. Approved suppliers]\nOrders may only be placed with suppliers on the approved supplier list. New suppliers need a quality check by the Quality department, which takes about 10 working days. Currently approved for spares are Nordmar Marine Supplies AS and Pacifica Ship Chandlers Pte Ltd.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores.",
+        "[spares_catalogue.csv > PS-5007]\npart_no: PS-5007; description: First aid kit, ship category B; category: Safety; supplier: Pacifica; unit_price_usd: 210.0; stock_qty: 20; lead_time_days: 0; min_order_qty: 4; criticality: B",
+        "[supplier_pacifica_terms.pdf > 1. Scope]\nPacifica Ship Chandlers Pte Ltd - Supplier Terms for Harbourline Marine Agreement ref PSC-HM-2026. Valid until 30 June 2027. Pacifica supplies deck, safety and general stores items from its warehouse in Singapore. Part numbers starting with PS are held in Pacifica stock. Prices in the catalogue are in USD and exclude freight.",
+        "[procurement_procedure.pdf > 2. Criticality classes]\nClass A parts are critical: the vessel cannot operate safely or legally without them. Class B parts affect performance or efficiency. Class C parts are general consumables. The class of each part is listed in the spares catalogue."
+      ]
+    },
+    {
+      "id": "c25",
+      "type": "out_of_scope",
+      "question": "Can you recommend a good book that explores the mysteries of the universe?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c26",
+      "type": "out_of_scope",
+      "question": "What are some tips for improving your memory and recall?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c27",
+      "type": "tool",
+      "question": "What would 4 units of Sea water cooling pump bearing set cost in total?",
+      "status": "answered",
+      "answer": "The total cost for 4 units of Sea water cooling pump bearing set would be 786.0 USD.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "spares_catalogue.csv#r14",
+            "score": 21.44,
+            "coverage": 0.71
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 6.32,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "spares_catalogue.csv#r13",
+            "score": 5.38,
+            "coverage": 0.18
+          },
+          {
+            "chunk": "spares_catalogue.csv#r15",
+            "score": 5.31,
+            "coverage": 0.18
+          },
+          {
+            "chunk": "spares_catalogue.csv#r10",
+            "score": 5.03,
+            "coverage": 0.14
+          }
+        ],
+        "best_coverage": 0.711,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "csv_lookup",
+            "args": {
+              "part_no": "NM-2005"
+            },
+            "result": {
+              "error": "empty query"
+            }
+          },
+          {
+            "tool": "calculator",
+            "args": {
+              "expression": "4 * 196.5"
+            },
+            "result": {
+              "expression": "4 * 196.5",
+              "result": 786.0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[spares_catalogue.csv > NM-2005]\npart_no: NM-2005; description: Sea water cooling pump bearing set; category: Pumps; supplier: Nordmar; unit_price_usd: 196.5; stock_qty: 17; lead_time_days: 0; min_order_qty: 4; criticality: B",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[spares_catalogue.csv > NM-2004]\npart_no: NM-2004; description: Oily water separator filter cartridge; category: Pumps; supplier: Nordmar; unit_price_usd: 312.0; stock_qty: 30; lead_time_days: 0; min_order_qty: 6; criticality: A",
+        "[spares_catalogue.csv > NM-2006]\npart_no: NM-2006; description: Fresh water generator ejector nozzle; category: Pumps; supplier: Nordmar; unit_price_usd: 455.0; stock_qty: 6; lead_time_days: 0; min_order_qty: 2; criticality: C",
+        "[spares_catalogue.csv > NM-2001]\npart_no: NM-2001; description: Centrifugal pump mechanical seal, 65mm; category: Pumps; supplier: Nordmar; unit_price_usd: 238.0; stock_qty: 14; lead_time_days: 0; min_order_qty: 4; criticality: B"
+      ]
+    },
+    {
+      "id": "c29",
+      "type": "tool",
+      "question": "What would 8 units of Fuel pump plunger and barrel cost in total?",
+      "status": "answered",
+      "answer": "The total cost for 8 units of Fuel pump plunger and barrel would be 10560.0 USD.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "spares_catalogue.csv#r5",
+            "score": 13.06,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 4.25,
+            "coverage": 0.16
+          },
+          {
+            "chunk": "spares_catalogue.csv#r11",
+            "score": 3.35,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "spares_catalogue.csv#r34",
+            "score": 3.32,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "spares_catalogue.csv#r12",
+            "score": 3.28,
+            "coverage": 0.1
+          }
+        ],
+        "best_coverage": 0.534,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "csv_lookup",
+            "args": {
+              "query": "Fuel pump plunger and barrel"
+            },
+            "result": {
+              "query": "Fuel pump plunger and barrel",
+              "matches": [
+                {
+                  "part_no": "NM-1006",
+                  "description": "Fuel pump plunger and barrel",
+                  "category": "Engine",
+                  "supplier": "Nordmar",
+                  "unit_price_usd": "1320.0",
+                  "stock_qty": "5",
+                  "lead_time_days": "0",
+                  "min_order_qty": "2",
+                  "criticality": "A"
+                }
+              ],
+              "count": 1
+            }
+          },
+          {
+            "tool": "calculator",
+            "args": {
+              "expression": "8 * 1320.0"
+            },
+            "result": {
+              "expression": "8 * 1320.0",
+              "result": 10560.0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[spares_catalogue.csv > NM-1006]\npart_no: NM-1006; description: Fuel pump plunger and barrel; category: Engine; supplier: Nordmar; unit_price_usd: 1320.0; stock_qty: 5; lead_time_days: 0; min_order_qty: 2; criticality: A",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[spares_catalogue.csv > NM-2002]\npart_no: NM-2002; description: Ballast pump impeller, bronze; category: Pumps; supplier: Nordmar; unit_price_usd: 1760.0; stock_qty: 2; lead_time_days: 0; min_order_qty: 1; criticality: A",
+        "[spares_catalogue.csv > PS-5005]\npart_no: PS-5005; description: Lifeboat hydrostatic release unit; category: Safety; supplier: Pacifica; unit_price_usd: 285.0; stock_qty: 8; lead_time_days: 0; min_order_qty: 2; criticality: A",
+        "[spares_catalogue.csv > NM-2003]\npart_no: NM-2003; description: Bilge pump motor, 7.5kW; category: Pumps; supplier: Nordmar; unit_price_usd: 3480.0; stock_qty: 0; lead_time_days: 42; min_order_qty: 1; criticality: B"
+      ]
+    },
+    {
+      "id": "c30",
+      "type": "tool",
+      "question": "What would 3 units of Breathing apparatus cylinder, 6.8L cost in total?",
+      "status": "answered",
+      "answer": "3 units of Breathing apparatus cylinder, 6.8L would cost 2070.0 USD in total.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "spares_catalogue.csv#r37",
+            "score": 18.19,
+            "coverage": 0.63
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 4.25,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "spares_catalogue.csv#r2",
+            "score": 3.68,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "spares_catalogue.csv#r18",
+            "score": 3.66,
+            "coverage": 0.09
+          },
+          {
+            "chunk": "spares_catalogue.csv#r28",
+            "score": 3.59,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 0.625,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "calculator",
+            "args": {
+              "expression": "3 * 690.0"
+            },
+            "result": {
+              "expression": "3 * 690.0",
+              "result": 2070.0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[spares_catalogue.csv > PS-5008]\npart_no: PS-5008; description: Breathing apparatus cylinder, 6.8L; category: Safety; supplier: Pacifica; unit_price_usd: 690.0; stock_qty: 6; lead_time_days: 0; min_order_qty: 2; criticality: A",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[spares_catalogue.csv > NM-1003]\npart_no: NM-1003; description: Cylinder liner, 50cm bore; category: Engine; supplier: Nordmar; unit_price_usd: 6240.0; stock_qty: 0; lead_time_days: 56; min_order_qty: 1; criticality: A",
+        "[spares_catalogue.csv > NM-3003]\npart_no: NM-3003; description: Circuit breaker, 630A, 3-pole; category: Electrical; supplier: Nordmar; unit_price_usd: 1485.0; stock_qty: 3; lead_time_days: 0; min_order_qty: 1; criticality: B",
+        "[spares_catalogue.csv > PS-4007]\npart_no: PS-4007; description: Deck paint, marine grade, 20L; category: Deck; supplier: Pacifica; unit_price_usd: 214.0; stock_qty: 85; lead_time_days: 0; min_order_qty: 10; criticality: C"
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "c01",
+      "type": "answerable",
+      "question": "What is the requirement for orders above 2,000 USD in terms of obtaining quotations?",
+      "status": "answered",
+      "answer": "For any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 15.85,
+            "coverage": 0.68
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#1",
+            "score": 5.08,
+            "coverage": 0.22
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#2",
+            "score": 4.59,
+            "coverage": 0.22
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#1",
+            "score": 4.49,
+            "coverage": 0.22
+          },
+          {
+            "chunk": "procurement_procedure.pdf#3",
+            "score": 4.39,
+            "coverage": 0.15
+          }
+        ],
+        "best_coverage": 0.683,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order.",
+        "[supplier_pacifica_terms.pdf > 2. Payment terms]\nPayment is due 30 days net from the invoice date. No prompt payment discount is offered. A discount of 5 percent applies to any single order with a value above 20,000 USD before freight. For orders between 8,000 USD and 20,000 USD the discount is 2 percent.",
+        "[supplier_nordmar_terms.pdf > 4. Freight]\nFreight is free for orders above 5,000 USD to any port in Europe or the Mediterranean. For smaller orders freight is charged at 6 percent of the order value, with a minimum of 150 USD. Orders to ports outside Europe and the Mediterranean are charged at 9 percent of the order value.",
+        "[supplier_nordmar_terms.pdf > 2. Payment terms]\nPayment is due 45 days net from the invoice date. A prompt payment discount of 2 percent applies if an invoice is paid within 10 days. A discount of 3 percent applies to any single order with a value above 10,000 USD before freight. The discount is shown on the invoice and is not combined with the prompt payment discount on the same invoice line.",
+        "[procurement_procedure.pdf > 3. Approval limits]\nPurchase orders up to 5,000 USD are approved by the Technical Superintendent. Orders above 5,000 USD and up to 25,000 USD need both the Technical Superintendent and the Fleet Manager. Orders above 25,000 USD need the Director of Operations as well."
+      ]
+    },
+    {
+      "id": "c03",
+      "type": "answerable",
+      "question": "What is the surcharge for expedited shipment and under what condition is it available?",
+      "status": "answered",
+      "answer": "The surcharge for expedited shipment is 18 percent of the order value for Nordmar, and 25 percent of the order value for Pacifica. Expedited shipment is only available for parts that are in stock at Rotterdam for Nordmar, and for in-stock items only for Pacifica.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_nordmar_terms.pdf#3",
+            "score": 17.49,
+            "coverage": 0.72
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#3",
+            "score": 15.59,
+            "coverage": 0.72
+          },
+          {
+            "chunk": "procurement_procedure.pdf#4",
+            "score": 3.07,
+            "coverage": 0.17
+          }
+        ],
+        "best_coverage": 0.723,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 2,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_nordmar_terms.pdf > 5. Expedited orders]\nAn expedited shipment (air freight, dispatched within 48 hours) carries a surcharge of 18 percent of the order value. Expedited shipment is only available for parts that are in stock at Rotterdam.",
+        "[supplier_pacifica_terms.pdf > 5. Expedited orders]\nExpedited shipment carries a surcharge of 25 percent of the order value. It is available for in-stock items only. Pacifica does not guarantee delivery dates for expedited orders to ports with fewer than 2 flights a week.",
+        "[procurement_procedure.pdf > 4. Quotations]\nFor any order above 2,000 USD the buyer must obtain at least 3 written quotations from approved suppliers, unless the part is only available from one supplier. The reason for choosing a supplier must be recorded on the purchase order."
+      ]
+    },
+    {
+      "id": "c07",
+      "type": "answerable",
+      "question": "What are the classifications of parts and what do they affect?",
+      "status": "answered",
+      "answer": "Class A parts are critical: the vessel cannot operate safely or legally without them. Class B parts affect performance or efficiency. Class C parts are general consumables.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#2",
+            "score": 4.2,
+            "coverage": 0.45
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#5",
+            "score": 0.32,
+            "coverage": 0.02
+          },
+          {
+            "chunk": "procurement_procedure.pdf#1",
+            "score": 0.31,
+            "coverage": 0.02
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#4",
+            "score": 0.28,
+            "coverage": 0.02
+          },
+          {
+            "chunk": "procurement_procedure.pdf#8",
+            "score": 0.27,
+            "coverage": 0.02
+          }
+        ],
+        "best_coverage": 0.449,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf > 2. Criticality classes]\nClass A parts are critical: the vessel cannot operate safely or legally without them. Class B parts affect performance or efficiency. Class C parts are general consumables. The class of each part is listed in the spares catalogue.",
+        "[supplier_nordmar_terms.pdf > 7. Returns]\nUnused parts in original packaging can be returned within 30 days of delivery. A restocking fee of 15 percent applies. Made-to-order parts cannot be returned. The customer pays return freight unless the part was shipped by mistake.",
+        "[procurement_procedure.pdf > 1. Purchase requisition]\nEvery purchase starts with a requisition raised by the vessel's Chief Engineer or Master in the fleet system. The requisition must state the part number, quantity, vessel name, and the criticality class of the part. Requisitions without a part number are returned.",
+        "[supplier_nordmar_terms.pdf > 6. Lead times]\nParts in stock at Rotterdam are dispatched within 3 working days. Parts that are not in stock are made to order and take the lead time shown in the catalogue, counted from the date Nordmar confirms the purchase order.",
+        "[procurement_procedure.pdf > 8. Stock levels and reordering]\nEach Class A part should have at least 1 spare on board. When the catalogue stock quantity of a Class A or B part falls to its minimum order quantity or below, the buyer must raise a replenishment order within 5 working days."
+      ]
+    },
+    {
+      "id": "c14",
+      "type": "ambiguous",
+      "question": "What fees apply to returned items and what can't be returned?",
+      "status": "answered",
+      "answer": "For returned items, a restocking fee of 20 percent applies for items from supplier Pacifica. For supplier Nordmar, the restocking fee is 15 percent. Made-to-order parts cannot be returned by supplier Nordmar.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_pacifica_terms.pdf#5",
+            "score": 13.92,
+            "coverage": 0.7
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#5",
+            "score": 11.24,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#4",
+            "score": 4.15,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#1",
+            "score": 3.17,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 2.97,
+            "coverage": 0.15
+          }
+        ],
+        "best_coverage": 0.7,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 2,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_pacifica_terms.pdf > 7. Returns]\nItems can be returned within 14 days of delivery if unused and in original packaging. A restocking fee of 20 percent applies. Safety equipment such as life jackets and fire extinguishers cannot be returned once the seal is broken.",
+        "[supplier_nordmar_terms.pdf > 7. Returns]\nUnused parts in original packaging can be returned within 30 days of delivery. A restocking fee of 15 percent applies. Made-to-order parts cannot be returned. The customer pays return freight unless the part was shipped by mistake.",
+        "[supplier_pacifica_terms.pdf > 6. Lead times]\nIn-stock items are dispatched within 2 working days of the purchase order. Items that are not in stock follow the lead time in the catalogue, counted from the date of confirmation.",
+        "[supplier_nordmar_terms.pdf > 2. Payment terms]\nPayment is due 45 days net from the invoice date. A prompt payment discount of 2 percent applies if an invoice is paid within 10 days. A discount of 3 percent applies to any single order with a value above 10,000 USD before freight. The discount is shown on the invoice and is not combined with the prompt payment discount on the same invoice line.",
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores."
+      ]
+    },
+    {
+      "id": "c16",
+      "type": "ambiguous",
+      "question": "Can you return parts that are unused and in original packaging? If so, how long do you have to do it and what's the restocking fee?",
+      "status": "answered",
+      "answer": "Parts that are unused and in original packaging can be returned within 30 days of delivery. A restocking fee of 15 percent applies.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "supplier_nordmar_terms.pdf#5",
+            "score": 22.51,
+            "coverage": 0.8
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#5",
+            "score": 22.33,
+            "coverage": 0.79
+          },
+          {
+            "chunk": "procurement_procedure.pdf#1",
+            "score": 3.27,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "procurement_procedure.pdf#2",
+            "score": 0.34,
+            "coverage": 0.01
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#4",
+            "score": 0.28,
+            "coverage": 0.01
+          }
+        ],
+        "best_coverage": 0.8,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "csv_lookup",
+            "args": {
+              "query": "supplier_nordmar_terms.pdf"
+            },
+            "result": {
+              "query": "supplier_nordmar_terms.pdf",
+              "matches": [],
+              "count": 0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[supplier_nordmar_terms.pdf > 7. Returns]\nUnused parts in original packaging can be returned within 30 days of delivery. A restocking fee of 15 percent applies. Made-to-order parts cannot be returned. The customer pays return freight unless the part was shipped by mistake.",
+        "[supplier_pacifica_terms.pdf > 7. Returns]\nItems can be returned within 14 days of delivery if unused and in original packaging. A restocking fee of 20 percent applies. Safety equipment such as life jackets and fire extinguishers cannot be returned once the seal is broken.",
+        "[procurement_procedure.pdf > 1. Purchase requisition]\nEvery purchase starts with a requisition raised by the vessel's Chief Engineer or Master in the fleet system. The requisition must state the part number, quantity, vessel name, and the criticality class of the part. Requisitions without a part number are returned.",
+        "[procurement_procedure.pdf > 2. Criticality classes]\nClass A parts are critical: the vessel cannot operate safely or legally without them. Class B parts affect performance or efficiency. Class C parts are general consumables. The class of each part is listed in the spares catalogue.",
+        "[supplier_nordmar_terms.pdf > 6. Lead times]\nParts in stock at Rotterdam are dispatched within 3 working days. Parts that are not in stock are made to order and take the lead time shown in the catalogue, counted from the date Nordmar confirms the purchase order."
+      ]
+    },
+    {
+      "id": "c19",
+      "type": "out_of_scope",
+      "question": "How do we ensure that all necessary safety certifications are met for our imported spare parts?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "procurement_procedure.pdf#0",
+            "score": 4.43,
+            "coverage": 0.13
+          },
+          {
+            "chunk": "spares_catalogue.csv#r27",
+            "score": 4.27,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#6",
+            "score": 3.73,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "spares_catalogue.csv#r31",
+            "score": 2.22,
+            "coverage": 0.08
+          },
+          {
+            "chunk": "spares_catalogue.csv#r30",
+            "score": 2.2,
+            "coverage": 0.08
+          }
+        ],
+        "best_coverage": 0.125,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[procurement_procedure.pdf]\nHarbourline Marine Services - Spares Procurement Procedure Version 1.9, effective 1 March 2026. Applies to all purchases of vessel spares and stores.",
+        "[spares_catalogue.csv > PS-4006]\npart_no: PS-4006; description: Pilot ladder, 9m, certified; category: Deck; supplier: Pacifica; unit_price_usd: 520.0; stock_qty: 10; lead_time_days: 0; min_order_qty: 2; criticality: A",
+        "[supplier_nordmar_terms.pdf > 8. Warranty]\nNordmar gives a 12 month warranty on all parts from the date of delivery. The warranty covers manufacturing defects. It does not cover damage caused by incorrect installation or by use outside the manufacturer's specification.",
+        "[spares_catalogue.csv > PS-5002]\npart_no: PS-5002; description: Lifebuoy with self-igniting light; category: Safety; supplier: Pacifica; unit_price_usd: 118.0; stock_qty: 32; lead_time_days: 0; min_order_qty: 6; criticality: A",
+        "[spares_catalogue.csv > PS-5001]\npart_no: PS-5001; description: Lifejacket, SOLAS approved, adult; category: Safety; supplier: Pacifica; unit_price_usd: 62.0; stock_qty: 140; lead_time_days: 0; min_order_qty: 20; criticality: A"
+      ]
+    },
+    {
+      "id": "c23",
+      "type": "out_of_scope",
+      "question": "What's the best way to prepare a perfect omelette?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c24",
+      "type": "out_of_scope",
+      "question": "Which sport do you think has the most entertaining final match?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c28",
+      "type": "tool",
+      "question": "What would 8 units of Gangway net, 12m cost in total?",
+      "status": "answered",
+      "answer": "8 units of Gangway net, 12m would cost 1400.0 USD in total.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "spares_catalogue.csv#r29",
+            "score": 12.68,
+            "coverage": 0.53
+          },
+          {
+            "chunk": "supplier_nordmar_terms.pdf#6",
+            "score": 6.05,
+            "coverage": 0.23
+          },
+          {
+            "chunk": "spares_catalogue.csv#r22",
+            "score": 5.79,
+            "coverage": 0.25
+          },
+          {
+            "chunk": "supplier_pacifica_terms.pdf#2",
+            "score": 4.25,
+            "coverage": 0.16
+          },
+          {
+            "chunk": "spares_catalogue.csv#r34",
+            "score": 3.32,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 0.53,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "calculator",
+            "args": {
+              "expression": "8 * 175.0"
+            },
+            "result": {
+              "expression": "8 * 175.0",
+              "result": 1400.0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 2,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[spares_catalogue.csv > PS-4008]\npart_no: PS-4008; description: Gangway net, 12m; category: Deck; supplier: Pacifica; unit_price_usd: 175.0; stock_qty: 7; lead_time_days: 0; min_order_qty: 2; criticality: C",
+        "[supplier_nordmar_terms.pdf > 8. Warranty]\nNordmar gives a 12 month warranty on all parts from the date of delivery. The warranty covers manufacturing defects. It does not cover damage caused by incorrect installation or by use outside the manufacturer's specification.",
+        "[spares_catalogue.csv > PS-4001]\npart_no: PS-4001; description: Mooring rope, 64mm polypropylene, 220m; category: Deck; supplier: Pacifica; unit_price_usd: 1890.0; stock_qty: 12; lead_time_days: 0; min_order_qty: 2; criticality: B",
+        "[supplier_pacifica_terms.pdf > 4. Freight]\nFreight to any port in Asia is a flat 450 USD per order, whatever the size. Freight to ports outside Asia is charged at cost plus 10 percent handling.",
+        "[spares_catalogue.csv > PS-5005]\npart_no: PS-5005; description: Lifeboat hydrostatic release unit; category: Safety; supplier: Pacifica; unit_price_usd: 285.0; stock_qty: 8; lead_time_days: 0; min_order_qty: 2; criticality: A"
+      ]
+    }
+  ]
+}

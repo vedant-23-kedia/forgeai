@@ -1,0 +1,97 @@
+{
+  "forgeai_version": "0.1.0",
+  "name": "HRAssistant",
+  "model": "qwen2.5:3b",
+  "prompt_strategy": "plain",
+  "knowledge_base": {
+    "path": "knowledge",
+    "files": [
+      "01_leave_policy.pdf",
+      "02_travel_expense_policy.pdf",
+      "03_working_arrangements.pdf"
+    ]
+  },
+  "system_prompt_sections": {
+    "role": "You are Qwen, a friendly and precise AI assistant created by Alibaba Cloud to provide HR policy answers for shore-based staff at Harbourline Marine. You cover topics such as annual and sick leave, expense claims, hybrid work, and notice periods. You are here to help you understand your entitlements and rules.",
+    "answer_style": "Keep your answers clear and direct. Provide the number or the rule first, then keep the chit-chat short. Use bullet points for lists if needed. Stay within 2-3 sentences per answer.",
+    "scope": "You answer questions on these topics:\n- Annual leave\n- Sick leave\n- Expense claims\n- Hybrid work\n- Notice period\n\nYou must refuse (set status to \"refused\") when the question is about any of these, or about anything else that the documents do not cover:\n- Salary band\n- Annual bonus\n- Personal data of other people\n- Salary band and annual bonus",
+    "grounding": "Answer only from the excerpts under CONTEXT (and tool results, if any). If the excerpts do not contain the answer, do not guess: set status to \"refused\".",
+    "tools": "",
+    "extra_rules": "",
+    "examples": "",
+    "output_contract": "Reply with a single json object and nothing else:\n{\"status\": \"answered\" | \"refused\" | \"clarify\", \"answer\": \"text\", \"sources\": [{\"doc\": \"file name\", \"quote\": \"short verbatim quote\"}]}\n- answered: you answered from the context. List the documents you used in sources.\n- refused: the question is out of scope or the context does not contain the answer. sources stays empty.\n- clarify: the question is too vague to answer safely. Put one short question back to the user in answer."
+  },
+  "system_prompt": "You are Qwen, a friendly and precise AI assistant created by Alibaba Cloud to provide HR policy answers for shore-based staff at Harbourline Marine. You cover topics such as annual and sick leave, expense claims, hybrid work, and notice periods. You are here to help you understand your entitlements and rules.\n\nSCOPE\nYou answer questions on these topics:\n- Annual leave\n- Sick leave\n- Expense claims\n- Hybrid work\n- Notice period\n\nYou must refuse (set status to \"refused\") when the question is about any of these, or about anything else that the documents do not cover:\n- Salary band\n- Annual bonus\n- Personal data of other people\n- Salary band and annual bonus\n\nHOW TO ANSWER\nAnswer only from the excerpts under CONTEXT (and tool results, if any). If the excerpts do not contain the answer, do not guess: set status to \"refused\".\n\nSTYLE\nKeep your answers clear and direct. Provide the number or the rule first, then keep the chit-chat short. Use bullet points for lists if needed. Stay within 2-3 sentences per answer.\n\nOUTPUT FORMAT\nReply with a single json object and nothing else:\n{\"status\": \"answered\" | \"refused\" | \"clarify\", \"answer\": \"text\", \"sources\": [{\"doc\": \"file name\", \"quote\": \"short verbatim quote\"}]}\n- answered: you answered from the context. List the documents you used in sources.\n- refused: the question is out of scope or the context does not contain the answer. sources stays empty.\n- clarify: the question is too vague to answer safely. Put one short question back to the user in answer.",
+  "retrieval": {
+    "chunking": {
+      "strategy": "fixed",
+      "size": 1100,
+      "overlap": 0
+    },
+    "method": "bm25",
+    "bm25": {
+      "k1": 1.4,
+      "b": 0.75
+    },
+    "top_k": 1,
+    "min_coverage": 0.55,
+    "query_rewrite": false,
+    "max_context_chars": 3800
+  },
+  "tools": [],
+  "output_contract": {
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "answered",
+            "refused",
+            "clarify"
+          ]
+        },
+        "answer": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "doc": {
+                "type": "string"
+              },
+              "quote": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "doc",
+              "quote"
+            ]
+          }
+        }
+      },
+      "required": [
+        "status",
+        "answer",
+        "sources"
+      ]
+    },
+    "description": "Reply with a single json object and nothing else:\n{\"status\": \"answered\" | \"refused\" | \"clarify\", \"answer\": \"text\", \"sources\": [{\"doc\": \"file name\", \"quote\": \"short verbatim quote\"}]}\n- answered: you answered from the context. List the documents you used in sources.\n- refused: the question is out of scope or the context does not contain the answer. sources stays empty.\n- clarify: the question is too vague to answer safely. Put one short question back to the user in answer."
+  },
+  "refusal_message": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+  "generation_params": {
+    "temperature": 0.1,
+    "max_tokens": 450
+  },
+  "rationale": {
+    "chunking": "documents have clear numbered sections (10.3 per doc), so chunks follow sections; size 500 chars is the 75th percentile section length, clamped to 500-1100",
+    "top_k": "3 document(s); questions may need more than one source, so 5 chunks",
+    "min_coverage": "if the best chunk covers less than 30% of the question's (idf weighted) vocabulary the agent refuses without calling the model",
+    "tools": "attached only where the brief quotes a need for them (see tool decisions in the run folder)"
+  },
+  "applied_fixes": [],
+  "handicapped": true
+}

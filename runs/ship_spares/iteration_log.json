@@ -1,0 +1,125 @@
+[
+  {
+    "iteration": 1,
+    "score_before": {
+      "pass_rate": 0.857,
+      "mean_score": 0.911
+    },
+    "failures_before": {
+      "retrieval_miss": 1,
+      "prompt_defect": 1,
+      "hallucination": 0,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_lower_min_coverage",
+        "category": "wrong_refusal",
+        "what": "retrieval.min_coverage 0.3 -> 0.18 (fewer questions refused before reaching the model)"
+      }
+    ],
+    "why": "dominant failure categories were wrong_refusal (1), retrieval_miss (1)",
+    "failures_addressed": [
+      "c12"
+    ],
+    "score_after": {
+      "pass_rate": 0.714,
+      "mean_score": 0.768
+    },
+    "failures_after": {
+      "retrieval_miss": 1,
+      "prompt_defect": 1,
+      "hallucination": 3,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [
+      "c17",
+      "c20",
+      "c21"
+    ],
+    "accepted": false,
+    "seconds": 17.3,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  },
+  {
+    "iteration": 2,
+    "score_before": {
+      "pass_rate": 0.857,
+      "mean_score": 0.911
+    },
+    "failures_before": {
+      "retrieval_miss": 1,
+      "prompt_defect": 1,
+      "hallucination": 0,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_soft_refusal",
+        "category": "wrong_refusal",
+        "what": "added 'refuse only if nothing relevant, partial answers are fine' rule to extra_rules"
+      }
+    ],
+    "why": "dominant failure categories were wrong_refusal (1), retrieval_miss (1)",
+    "failures_addressed": [
+      "c12"
+    ],
+    "score_after": {
+      "pass_rate": 0.81,
+      "mean_score": 0.877
+    },
+    "failures_after": {
+      "retrieval_miss": 1,
+      "prompt_defect": 2,
+      "hallucination": 0,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [
+      "c13"
+    ],
+    "accepted": false,
+    "seconds": 54.5,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  },
+  {
+    "iteration": 3,
+    "score_before": {
+      "pass_rate": 0.857,
+      "mean_score": 0.911
+    },
+    "failures_before": {
+      "retrieval_miss": 1,
+      "prompt_defect": 1,
+      "hallucination": 0,
+      "wrong_refusal": 1
+    },
+    "changes": [
+      {
+        "fix": "fix_query_rewrite",
+        "category": "wrong_refusal",
+        "what": "turned on query expansion (model adds the formal/synonym terms a policy would use before searching)"
+      }
+    ],
+    "why": "dominant failure categories were wrong_refusal (1), retrieval_miss (1)",
+    "failures_addressed": [
+      "c12"
+    ],
+    "score_after": {
+      "pass_rate": 0.857,
+      "mean_score": 0.911
+    },
+    "failures_after": {
+      "retrieval_miss": 1,
+      "prompt_defect": 1,
+      "hallucination": 0,
+      "wrong_refusal": 1
+    },
+    "newly_fixed": [],
+    "newly_broken": [],
+    "accepted": false,
+    "seconds": 96.7,
+    "rolled_back": "no improvement on the dev set, definition rolled back to the previous version"
+  }
+]

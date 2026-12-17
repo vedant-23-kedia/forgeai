@@ -1,0 +1,30 @@
+{
+  "tools": [
+    "weather_lookup"
+  ],
+  "decisions": [
+    {
+      "tool": "csv_lookup",
+      "attached": false,
+      "reason": "no csv file in the document folder"
+    },
+    {
+      "tool": "calculator",
+      "attached": false,
+      "evidence": "",
+      "reason": "no sentence in the brief asks for this"
+    },
+    {
+      "tool": "weather_lookup",
+      "attached": true,
+      "evidence": "Before a lift they should also be able to ask it for the current wind and weather conditions in Rotterdam.",
+      "reason": "a sentence in the brief asks for it"
+    },
+    {
+      "tool": "current_date",
+      "attached": false,
+      "evidence": "",
+      "reason": "no sentence in the brief asks for this"
+    }
+  ]
+}

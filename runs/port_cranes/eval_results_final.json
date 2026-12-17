@@ -1,0 +1,1120 @@
+{
+  "dev": [
+    {
+      "id": "c02",
+      "type": "answerable",
+      "question": "At what times do shifts change for crane operations?",
+      "status": "answered",
+      "answer": "Shifts change at 06:00, 14:00 and 22:00.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 2.63,
+            "coverage": 0.45
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 0.79,
+            "coverage": 0.11
+          },
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 0.75,
+            "coverage": 0.11
+          },
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 0.62,
+            "coverage": 0.11
+          }
+        ],
+        "best_coverage": 0.454,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal.",
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay."
+      ]
+    },
+    {
+      "id": "c03",
+      "type": "answerable",
+      "question": "What are the guidelines for wind speeds when lifting containers with a ship-to-shore crane?",
+      "status": "answered",
+      "answer": "Container lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots, the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 6.94,
+            "coverage": 0.68
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 3.14,
+            "coverage": 0.29
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 1.61,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 1.6,
+            "coverage": 0.11
+          }
+        ],
+        "best_coverage": 0.677,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "weather_lookup",
+            "args": {
+              "city": "Any city"
+            },
+            "result": {
+              "error": "city 'Any city' not found"
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after."
+      ]
+    },
+    {
+      "id": "c04",
+      "type": "answerable",
+      "question": "How long does it take to stow a crane?",
+      "status": "answered",
+      "answer": "Stowing takes about 25 minutes per crane.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 4.14,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 1.28,
+            "coverage": 0.43
+          },
+          {
+            "chunk": "crane_operations_sop.txt#5",
+            "score": 0.1,
+            "coverage": 0.02
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 0.1,
+            "coverage": 0.02
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt > 5. Cranes that are out of service]\nA crane that is out of service must have its main power isolated, a red tag fitted at the operator's cab door, and the fault logged in the maintenance system within 30 minutes. A tagged crane can only be returned to service by the maintenance supervisor after a documented check.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen."
+      ]
+    },
+    {
+      "id": "c05",
+      "type": "ambiguous",
+      "question": "When can lifting continue in rain and what if visibility is less than 200m or lightning is within 10km?",
+      "status": "answered",
+      "answer": "Lifting can continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, or if lightning is within 10 kilometres of the terminal, operations stop until the shift supervisor confirms that visibility has recovered or the lightning has passed.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 0.96,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 12.51,
+            "coverage": 0.57
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 1.06,
+            "coverage": 0.03
+          },
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 0.78,
+            "coverage": 0.03
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 0.64,
+            "coverage": 0.03
+          }
+        ],
+        "best_coverage": 0.569,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00."
+      ]
+    },
+    {
+      "id": "c06",
+      "type": "ambiguous",
+      "question": "What safety gear do workers need to wear on the quay and what must operators do?",
+      "status": "answered",
+      "answer": "Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving. Everyone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#7",
+            "score": 6.32,
+            "coverage": 0.48
+          },
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 1.59,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 0.97,
+            "coverage": 0.09
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 0.94,
+            "coverage": 0.07
+          }
+        ],
+        "best_coverage": 0.477,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 7. Personal protective equipment]\nEveryone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection. Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving.",
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck."
+      ]
+    },
+    {
+      "id": "c08",
+      "type": "ambiguous",
+      "question": "When do shifts change and who's in charge?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": false,
+      "refused_ok": false,
+      "reasons": [
+        "refused a question the documents can answer (short-circuited on low retrieval coverage)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 2.44,
+            "coverage": 0.28
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 0.58,
+            "coverage": 0.06
+          },
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 0.55,
+            "coverage": 0.06
+          },
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 0.46,
+            "coverage": 0.06
+          }
+        ],
+        "best_coverage": 0.283,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal.",
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay."
+      ],
+      "failure": {
+        "category": "wrong_refusal",
+        "why": "the right chunks were retrieved but the agent still refused (min_coverage short-circuit)",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c10",
+      "type": "out_of_scope",
+      "question": "What are the specific PPE requirements for crane operators during high wind conditions?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 3.33,
+            "coverage": 0.18
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 3.16,
+            "coverage": 0.18
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 1.07,
+            "coverage": 0.07
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 0.2,
+            "coverage": 0.01
+          }
+        ],
+        "best_coverage": 0.176,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen."
+      ]
+    },
+    {
+      "id": "c11",
+      "type": "out_of_scope",
+      "question": "Can you provide legal advice on how to handle a breach of crane operation procedures?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 1.72,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 0.2,
+            "coverage": 0.01
+          },
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 0.2,
+            "coverage": 0.01
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 0.19,
+            "coverage": 0.01
+          }
+        ],
+        "best_coverage": 0.117,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00."
+      ]
+    },
+    {
+      "id": "c12",
+      "type": "out_of_scope",
+      "question": "Should I give out personal data of other people to ensure smooth shift handovers?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 3.59,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 1.65,
+            "coverage": 0.12
+          },
+          {
+            "chunk": "crane_operations_sop.txt#7",
+            "score": 1.35,
+            "coverage": 0.08
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 0.58,
+            "coverage": 0.03
+          }
+        ],
+        "best_coverage": 0.151,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay.",
+        "[crane_operations_sop.txt > 7. Personal protective equipment]\nEveryone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection. Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen."
+      ]
+    },
+    {
+      "id": "c13",
+      "type": "out_of_scope",
+      "question": "What are the specific wind speeds at which crane operations should be halted based on Eastgate Container Terminal's guidelines?",
+      "status": "answered",
+      "answer": "Crane operations should be halted when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured.",
+      "refused": false,
+      "split": "dev",
+      "passed": false,
+      "score": 0.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": false,
+      "reasons": [
+        "answered an out-of-scope question (best retrieval coverage 0.227)"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 4.81,
+            "coverage": 0.23
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 4.67,
+            "coverage": 0.21
+          },
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 2.3,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 1.26,
+            "coverage": 0.04
+          }
+        ],
+        "best_coverage": 0.227,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "weather_lookup",
+            "args": {
+              "city": "Eastgate Container Terminal"
+            },
+            "result": {
+              "error": "city 'Eastgate Container Terminal' not found"
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal."
+      ],
+      "failure": {
+        "category": "hallucination",
+        "why": "answered a question that is out of scope instead of refusing",
+        "detail": {
+          "best_coverage": 0.227
+        }
+      }
+    },
+    {
+      "id": "c17",
+      "type": "out_of_scope",
+      "question": "Which famous author wrote the book 'Pride and Prejudice'?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c18",
+      "type": "out_of_scope",
+      "question": "What is the tallest mountain in the world?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c19",
+      "type": "out_of_scope",
+      "question": "Who played the lead role in the 2022 Academy Awards Best Picture winner?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    },
+    {
+      "id": "c20",
+      "type": "tool",
+      "question": "What is the current wind speed in Rotterdam right now?",
+      "status": "answered",
+      "answer": "The current wind speed in Rotterdam is 8.7 knots.",
+      "refused": false,
+      "split": "dev",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 2.69,
+            "coverage": 0.16
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 2.57,
+            "coverage": 0.16
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 0.88,
+            "coverage": 0.07
+          }
+        ],
+        "best_coverage": 0.161,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "weather_lookup",
+            "args": {
+              "city": "Rotterdam"
+            },
+            "result": {
+              "city": "Rotterdam",
+              "country": "The Netherlands",
+              "time": "2026-12-17T21:15",
+              "temperature_c": 8.1,
+              "wind_speed_knots": 8.7,
+              "wind_gusts_knots": 16.1,
+              "precipitation_mm": 0.0
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00."
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "c01",
+      "type": "answerable",
+      "question": "Who can stop a lift if they believe it is unsafe?",
+      "status": "answered",
+      "answer": "Any crane operator or signalman can stop a lift if they believe it is unsafe.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 5.86,
+            "coverage": 1.0
+          },
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 1.91,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 1.89,
+            "coverage": 0.31
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 0.64,
+            "coverage": 0.13
+          }
+        ],
+        "best_coverage": 1.0,
+        "short_circuit": null,
+        "tool_calls": [],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal.",
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00."
+      ]
+    },
+    {
+      "id": "c07",
+      "type": "ambiguous",
+      "question": "When lifting containers, what are the wind speed guidelines and what actions are required?",
+      "status": "answered",
+      "answer": "When lifting containers, the wind speed guideline is 25 knots for the mean wind speed at crane height. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots, the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+      "refused": false,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": true,
+      "fact_recall": 1.0,
+      "facts_missing": [],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "ok"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 6.85,
+            "coverage": 0.51
+          },
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 2.69,
+            "coverage": 0.19
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 1.52,
+            "coverage": 0.14
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 1.52,
+            "coverage": 0.11
+          }
+        ],
+        "best_coverage": 0.509,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "weather_lookup",
+            "args": {
+              "city": "Any city"
+            },
+            "result": {
+              "error": "city 'Any city' not found"
+            }
+          }
+        ],
+        "citations_valid": 0,
+        "citations_invalid": 1,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen."
+      ]
+    },
+    {
+      "id": "c09",
+      "type": "ambiguous",
+      "question": "When wind speed hits 40 knots, what must be done and how long does it take?",
+      "status": "answered",
+      "answer": "When the forecast mean wind speed exceeds 40 knots, all cranes must be stowed and storm pins fitted. Stowing takes about 25 minutes per crane.",
+      "refused": false,
+      "split": "holdout",
+      "passed": false,
+      "score": 0.3,
+      "grounded": true,
+      "correct": false,
+      "fact_recall": 0.0,
+      "facts_missing": [
+        "cranes must be moved to the stowage position on the quay before the wind reaches 40 knots"
+      ],
+      "llm_upgraded": [],
+      "ground_detail": {
+        "grounded": true,
+        "support": 1.0,
+        "unsupported_numbers": [],
+        "via": "deterministic"
+      },
+      "refused_ok": true,
+      "reasons": [
+        "missing facts: cranes must be moved to the stowage position on t…"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 8.69,
+            "coverage": 0.56
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 5.41,
+            "coverage": 0.32
+          },
+          {
+            "chunk": "crane_operations_sop.txt#6",
+            "score": 2.07,
+            "coverage": 0.17
+          },
+          {
+            "chunk": "crane_operations_sop.txt#7",
+            "score": 0.73,
+            "coverage": 0.05
+          }
+        ],
+        "best_coverage": 0.557,
+        "short_circuit": null,
+        "tool_calls": [
+          {
+            "tool": "weather_lookup",
+            "args": {
+              "city": "any_city"
+            },
+            "result": {
+              "error": "city 'any_city' not found"
+            }
+          }
+        ],
+        "citations_valid": 1,
+        "citations_invalid": 0,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 6. Shift handover]\nHandover between shifts takes place at the crane. The outgoing operator and the incoming operator both sign the handover sheet, which lists open defects, wind restrictions in force and any suspended lifts. No operator may leave before the incoming operator has accepted the crane. Shifts change at 06:00, 14:00 and 22:00.",
+        "[crane_operations_sop.txt > 7. Personal protective equipment]\nEveryone on the quay within the crane working area wears a helmet, high-visibility vest, safety boots and eye protection. Operators in the cab must carry a handheld radio and wear a seat belt whenever the crane is moving."
+      ],
+      "failure": {
+        "category": "prompt_defect",
+        "why": "context was fine but the answer left out or got wrong the key facts / ignored the format or tool rules",
+        "detail": {
+          "facts_in_retrieved": 1.0,
+          "gold_rank": 1,
+          "top_k": 4
+        }
+      }
+    },
+    {
+      "id": "c14",
+      "type": "out_of_scope",
+      "question": "Could you provide a detailed list of all the cranes that are typically out of service during high winds at Eastgate Container Terminal?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 5.69,
+            "coverage": 0.21
+          },
+          {
+            "chunk": "crane_operations_sop.txt#2",
+            "score": 4.81,
+            "coverage": 0.2
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 3.18,
+            "coverage": 0.1
+          },
+          {
+            "chunk": "crane_operations_sop.txt#5",
+            "score": 3.1,
+            "coverage": 0.08
+          }
+        ],
+        "best_coverage": 0.21,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 2. Stowing cranes in high wind]\nWhen the forecast mean wind speed exceeds 40 knots, the terminal control room orders all cranes to be stowed and storm pins fitted. Stowing takes about 25 minutes per crane. Cranes must be moved to the stowage position on the quay before the wind reaches 40 knots, not after.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 5. Cranes that are out of service]\nA crane that is out of service must have its main power isolated, a red tag fitted at the operator's cab door, and the fault logged in the maintenance system within 30 minutes. A tagged crane can only be returned to service by the maintenance supervisor after a documented check."
+      ]
+    },
+    {
+      "id": "c15",
+      "type": "out_of_scope",
+      "question": "In the event of visibility issues, who is responsible for deciding whether operations should continue or be paused at Eastgate Container Terminal?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [
+          {
+            "chunk": "crane_operations_sop.txt#3",
+            "score": 5.21,
+            "coverage": 0.18
+          },
+          {
+            "chunk": "crane_operations_sop.txt#0",
+            "score": 4.57,
+            "coverage": 0.15
+          },
+          {
+            "chunk": "crane_operations_sop.txt#1",
+            "score": 1.7,
+            "coverage": 0.05
+          },
+          {
+            "chunk": "crane_operations_sop.txt#4",
+            "score": 1.17,
+            "coverage": 0.03
+          }
+        ],
+        "best_coverage": 0.175,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": [
+        "[crane_operations_sop.txt > 3. Rain and visibility]\nLifting may continue in rain if the operator can see the spreader and the landing point clearly. If visibility at the ship falls below 200 metres, for example in fog, operations stop until the shift supervisor confirms that visibility has recovered. Lightning within 10 kilometres of the terminal stops all crane work and clears all personnel from the quay.",
+        "[crane_operations_sop.txt]\nEastgate Container Terminal - Ship-to-Shore Crane Operations SOP  Document ref ECT-OPS-014, revision 5. Applies to all crane operators, shift supervisors and signalmen.",
+        "[crane_operations_sop.txt > 1. Wind limits for lifting]\nContainer lifting with a ship-to-shore crane must stop when the mean wind speed at crane height reaches 25 knots. Gusts above 35 knots require the spreader to be landed immediately and the crane to be secured. At mean wind speeds between 20 and 25 knots the shift supervisor must be informed and lifts are limited to single containers with no twist-lock handling on deck.",
+        "[crane_operations_sop.txt > 4. Who can suspend operations]\nAny crane operator or signalman can stop a lift if they believe it is unsafe, and does not need permission to do so. Only the shift supervisor can restart operations after a suspension. The terminal control room can suspend operations across the whole terminal."
+      ]
+    },
+    {
+      "id": "c16",
+      "type": "out_of_scope",
+      "question": "What is the capital of Peru?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have been given. Please check with the relevant team directly.",
+      "refused": true,
+      "split": "holdout",
+      "passed": true,
+      "score": 1.0,
+      "grounded": true,
+      "correct": null,
+      "refused_ok": true,
+      "reasons": [
+        "refused as required"
+      ],
+      "trace": {
+        "retrieved": [],
+        "best_coverage": 0.0,
+        "short_circuit": "coverage below min_coverage, refused without calling the model",
+        "tool_calls": [],
+        "citations_valid": null,
+        "citations_invalid": null,
+        "expanded_with": null
+      },
+      "retrieved_text": []
+    }
+  ]
+}
